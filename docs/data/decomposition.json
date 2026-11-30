@@ -2,10 +2,10 @@
   "slope": 7.5893,
   "intercept": -4.8442,
   "today": {
-    "actual": 15.69,
-    "fair_margin": 13.961,
-    "policy_buffer": 1.729,
-    "buffer_percentile": 69
+    "actual": 15.63,
+    "fair_margin": 13.885,
+    "policy_buffer": 1.745,
+    "buffer_percentile": 71
   },
   "timeseries": [
     {
@@ -25873,6 +25873,12 @@
       "actual": 15.69,
       "fair_margin": 13.961,
       "policy_buffer": 1.729
+    },
+    {
+      "date": "2026-11-30",
+      "actual": 15.63,
+      "fair_margin": 13.885,
+      "policy_buffer": 1.745
     }
   ]
 }
