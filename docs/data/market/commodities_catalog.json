@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-05 18:49:28 IST",
-  "total_contracts": 124,
-  "total_commodities": 25,
-  "total_bars": 5565458,
+  "generated_at": "2026-12-13 01:12:20 IST",
+  "total_contracts": 127,
+  "total_commodities": 26,
+  "total_bars": 5798957,
   "commodities": {
     "ALUMINI": {
       "commodity": "ALUMINI",
       "contracts_count": 5,
       "active_contracts": 3,
       "expired_contracts": 2,
-      "total_bars": 161692,
-      "latest_price": 303.35
+      "total_bars": 173326,
+      "latest_price": 298.0
     },
     "ALUMINIUM": {
       "commodity": "ALUMINIUM",
       "contracts_count": 5,
       "active_contracts": 3,
       "expired_contracts": 2,
-      "total_bars": 149486,
-      "latest_price": 302.25
+      "total_bars": 159830,
+      "latest_price": 296.05
     },
     "CARDAMOM": {
       "commodity": "CARDAMOM",
-      "contracts_count": 4,
-      "active_contracts": 2,
+      "contracts_count": 5,
+      "active_contracts": 3,
       "expired_contracts": 2,
-      "total_bars": 46580,
-      "latest_price": 3100.0
+      "total_bars": 52962,
+      "latest_price": 3264.0
     },
     "COPPER": {
       "commodity": "COPPER",
       "contracts_count": 8,
       "active_contracts": 6,
       "expired_contracts": 2,
-      "total_bars": 378273,
+      "total_bars": 398778,
       "latest_price": 1157.3
     },
     "COTTON": {
@@ -49,7 +49,7 @@
       "contracts_count": 6,
       "active_contracts": 4,
       "expired_contracts": 2,
-      "total_bars": 241492,
+      "total_bars": 250441,
       "latest_price": 8053.0
     },
     "CRUDEOILM": {
@@ -57,7 +57,7 @@
       "contracts_count": 6,
       "active_contracts": 5,
       "expired_contracts": 1,
-      "total_bars": 213261,
+      "total_bars": 222221,
       "latest_price": 7083.0
     },
     "ELECDMBL": {
@@ -73,15 +73,15 @@
       "contracts_count": 3,
       "active_contracts": 2,
       "expired_contracts": 1,
-      "total_bars": 159867,
-      "latest_price": 130181.0
+      "total_bars": 168823,
+      "latest_price": 127750.0
     },
     "GOLDM": {
       "commodity": "GOLDM",
       "contracts_count": 5,
       "active_contracts": 4,
       "expired_contracts": 1,
-      "total_bars": 226230,
+      "total_bars": 235190,
       "latest_price": 146576.0
     },
     "GOLDPETAL": {
@@ -89,7 +89,7 @@
       "contracts_count": 7,
       "active_contracts": 6,
       "expired_contracts": 1,
-      "total_bars": 396120,
+      "total_bars": 405053,
       "latest_price": 13477.0
     },
     "GOLDTEN": {
@@ -97,48 +97,56 @@
       "contracts_count": 8,
       "active_contracts": 6,
       "expired_contracts": 2,
-      "total_bars": 490503,
-      "latest_price": 134400.0
+      "total_bars": 517310,
+      "latest_price": 132190.0
     },
     "LEAD": {
       "commodity": "LEAD",
       "contracts_count": 4,
       "active_contracts": 2,
       "expired_contracts": 2,
-      "total_bars": 73208,
-      "latest_price": 193.6
+      "total_bars": 78946,
+      "latest_price": 193.15
     },
     "LEADMINI": {
       "commodity": "LEADMINI",
       "contracts_count": 4,
       "active_contracts": 2,
       "expired_contracts": 2,
-      "total_bars": 87686,
-      "latest_price": 194.35
+      "total_bars": 95586,
+      "latest_price": 197.25
+    },
+    "MCXBULLDEX": {
+      "commodity": "MCXBULLDEX",
+      "contracts_count": 1,
+      "active_contracts": 1,
+      "expired_contracts": 0,
+      "total_bars": 554,
+      "latest_price": 26940.0
     },
     "MENTHAOIL": {
       "commodity": "MENTHAOIL",
-      "contracts_count": 4,
-      "active_contracts": 2,
+      "contracts_count": 5,
+      "active_contracts": 3,
       "expired_contracts": 2,
-      "total_bars": 116286,
-      "latest_price": 1336.5
+      "total_bars": 126137,
+      "latest_price": 1333.1
     },
     "NATGASMINI": {
       "commodity": "NATGASMINI",
       "contracts_count": 8,
       "active_contracts": 6,
       "expired_contracts": 2,
-      "total_bars": 454039,
-      "latest_price": 230.0
+      "total_bars": 476423,
+      "latest_price": 226.7
     },
     "NATURALGAS": {
       "commodity": "NATURALGAS",
       "contracts_count": 8,
       "active_contracts": 6,
       "expired_contracts": 2,
-      "total_bars": 380084,
-      "latest_price": 224.9
+      "total_bars": 402117,
+      "latest_price": 229.2
     },
     "NICKEL": {
       "commodity": "NICKEL",
@@ -161,15 +169,15 @@
       "contracts_count": 4,
       "active_contracts": 3,
       "expired_contracts": 1,
-      "total_bars": 272978,
-      "latest_price": 165675.0
+      "total_bars": 281910,
+      "latest_price": 156800.0
     },
     "SILVERM": {
       "commodity": "SILVERM",
       "contracts_count": 6,
       "active_contracts": 5,
       "expired_contracts": 1,
-      "total_bars": 524960,
+      "total_bars": 533920,
       "latest_price": 168561.0
     },
     "SILVERMIC": {
@@ -177,7 +185,7 @@
       "contracts_count": 5,
       "active_contracts": 4,
       "expired_contracts": 1,
-      "total_bars": 391532,
+      "total_bars": 400470,
       "latest_price": 166600.0
     },
     "SUNOIL": {
@@ -193,16 +201,16 @@
       "contracts_count": 5,
       "active_contracts": 3,
       "expired_contracts": 2,
-      "total_bars": 148684,
-      "latest_price": 357.35
+      "total_bars": 157536,
+      "latest_price": 350.6
     },
     "ZINCMINI": {
       "commodity": "ZINCMINI",
       "contracts_count": 5,
       "active_contracts": 3,
       "expired_contracts": 2,
-      "total_bars": 147192,
-      "latest_price": 357.85
+      "total_bars": 156119,
+      "latest_price": 350.75
     }
   },
   "contracts": [
@@ -211,11 +219,11 @@
       "commodity": "ALUMINI",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 38597,
+      "total_bars": 43072,
       "start_time": "2026-10-01 09:50",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 304.9,
-      "latest_oi": 1997,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 298.7,
+      "latest_oi": 2048,
       "file": "data/mcx_vault/contract_wise/MCX_ALUMINI26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -247,11 +255,11 @@
       "commodity": "ALUMINI",
       "expiry": "27FEB",
       "status": "active",
-      "total_bars": 2060,
+      "total_bars": 4752,
       "start_time": "2026-12-01 09:02",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 299.85,
-      "latest_oi": 12,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 295.45,
+      "latest_oi": 15,
       "file": "data/mcx_vault/contract_wise/MCX_ALUMINI27FEBFUT_1m_contract_wise.parquet"
     },
     {
@@ -259,11 +267,11 @@
       "commodity": "ALUMINI",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 16260,
+      "total_bars": 20727,
       "start_time": "2026-11-03 13:42",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 303.35,
-      "latest_oi": 678,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 298.0,
+      "latest_oi": 916,
       "file": "data/mcx_vault/contract_wise/MCX_ALUMINI27JANFUT_1m_contract_wise.parquet"
     },
     {
@@ -271,11 +279,11 @@
       "commodity": "ALUMINIUM",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 36166,
+      "total_bars": 40639,
       "start_time": "2026-10-01 11:14",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 303.85,
-      "latest_oi": 4460,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 297.35,
+      "latest_oi": 4216,
       "file": "data/mcx_vault/contract_wise/MCX_ALUMINIUM26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -307,11 +315,11 @@
       "commodity": "ALUMINIUM",
       "expiry": "27FEB",
       "status": "active",
-      "total_bars": 719,
+      "total_bars": 2335,
       "start_time": "2026-11-27 11:56",
-      "end_time": "2026-11-27 23:54",
-      "latest_close": 304.05,
-      "latest_oi": 0,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 297.0,
+      "latest_oi": 6,
       "file": "data/mcx_vault/contract_wise/MCX_ALUMINIUM27FEBFUT_1m_contract_wise.parquet"
     },
     {
@@ -319,11 +327,11 @@
       "commodity": "ALUMINIUM",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 13424,
+      "total_bars": 17679,
       "start_time": "2026-11-10 20:22",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 302.25,
-      "latest_oi": 544,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 296.05,
+      "latest_oi": 857,
       "file": "data/mcx_vault/contract_wise/MCX_ALUMINIUM27JANFUT_1m_contract_wise.parquet"
     },
     {
@@ -331,11 +339,11 @@
       "commodity": "CARDAMOM",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 11183,
+      "total_bars": 15264,
       "start_time": "2026-10-27 09:07",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 3050.0,
-      "latest_oi": 8,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 2850.0,
+      "latest_oi": 15,
       "file": "data/mcx_vault/contract_wise/MCX_CARDAMOM26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -367,23 +375,35 @@
       "commodity": "CARDAMOM",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 4651,
+      "total_bars": 6065,
       "start_time": "2026-10-27 09:11",
-      "end_time": "2026-12-02 23:54",
-      "latest_close": 3100.0,
-      "latest_oi": 2,
+      "end_time": "2026-12-09 23:54",
+      "latest_close": 3050.0,
+      "latest_oi": 11,
       "file": "data/mcx_vault/contract_wise/MCX_CARDAMOM27JANFUT_1m_contract_wise.parquet"
+    },
+    {
+      "symbol": "MCX:CARDAMOM27MARFUT",
+      "commodity": "CARDAMOM",
+      "expiry": "27MAR",
+      "status": "active",
+      "total_bars": 887,
+      "start_time": "2026-12-07 09:08",
+      "end_time": "2026-12-07 23:54",
+      "latest_close": 3264.0,
+      "latest_oi": 1,
+      "file": "data/mcx_vault/contract_wise/MCX_CARDAMOM27MARFUT_1m_contract_wise.parquet"
     },
     {
       "symbol": "MCX:COPPER26DECFUT",
       "commodity": "COPPER",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 74735,
+      "total_bars": 79210,
       "start_time": "2026-08-03 10:38",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 1180.0,
-      "latest_oi": 6275,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 1148.2,
+      "latest_oi": 7697,
       "file": "data/mcx_vault/contract_wise/MCX_COPPER26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -415,11 +435,11 @@
       "commodity": "COPPER",
       "expiry": "27FEB",
       "status": "active",
-      "total_bars": 20364,
+      "total_bars": 24826,
       "start_time": "2026-11-02 09:12",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 1183.2,
-      "latest_oi": 432,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 1154.2,
+      "latest_oi": 541,
       "file": "data/mcx_vault/contract_wise/MCX_COPPER27FEBFUT_1m_contract_wise.parquet"
     },
     {
@@ -427,11 +447,11 @@
       "commodity": "COPPER",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 37988,
+      "total_bars": 42463,
       "start_time": "2026-10-01 09:35",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 1180.9,
-      "latest_oi": 2373,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 1150.0,
+      "latest_oi": 2684,
       "file": "data/mcx_vault/contract_wise/MCX_COPPER27JANFUT_1m_contract_wise.parquet"
     },
     {
@@ -439,11 +459,11 @@
       "commodity": "COPPER",
       "expiry": "27JUN",
       "status": "active",
-      "total_bars": 21512,
+      "total_bars": 24408,
       "start_time": "2026-09-21 09:15",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 1204.0,
-      "latest_oi": 330,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 1173.8,
+      "latest_oi": 339,
       "file": "data/mcx_vault/contract_wise/MCX_COPPER27JUNFUT_1m_contract_wise.parquet"
     },
     {
@@ -451,11 +471,11 @@
       "commodity": "COPPER",
       "expiry": "27MAR",
       "status": "active",
-      "total_bars": 53458,
+      "total_bars": 57655,
       "start_time": "2026-09-01 11:24",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 1187.05,
-      "latest_oi": 502,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 1159.55,
+      "latest_oi": 503,
       "file": "data/mcx_vault/contract_wise/MCX_COPPER27MARFUT_1m_contract_wise.parquet"
     },
     {
@@ -487,11 +507,11 @@
       "commodity": "CRUDEOIL",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 63356,
+      "total_bars": 67831,
       "start_time": "2026-08-17 15:29",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 7731.0,
-      "latest_oi": 6981,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 7138.0,
+      "latest_oi": 10857,
       "file": "data/mcx_vault/contract_wise/MCX_CRUDEOIL26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -535,11 +555,11 @@
       "commodity": "CRUDEOIL",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 36633,
+      "total_bars": 41107,
       "start_time": "2026-09-17 15:14",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 7667.0,
-      "latest_oi": 1497,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 7114.0,
+      "latest_oi": 3818,
       "file": "data/mcx_vault/contract_wise/MCX_CRUDEOIL27JANFUT_1m_contract_wise.parquet"
     },
     {
@@ -559,11 +579,11 @@
       "commodity": "CRUDEOILM",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 54472,
+      "total_bars": 58952,
       "start_time": "2026-09-07 09:00",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 7719.0,
-      "latest_oi": 20258,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 7141.0,
+      "latest_oi": 30256,
       "file": "data/mcx_vault/contract_wise/MCX_CRUDEOILM26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -595,11 +615,11 @@
       "commodity": "CRUDEOILM",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 50056,
+      "total_bars": 54536,
       "start_time": "2026-09-07 09:00",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 7661.0,
-      "latest_oi": 7768,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 7115.0,
+      "latest_oi": 14237,
       "file": "data/mcx_vault/contract_wise/MCX_CRUDEOILM27JANFUT_1m_contract_wise.parquet"
     },
     {
@@ -679,11 +699,11 @@
       "commodity": "GOLD",
       "expiry": "27APR",
       "status": "active",
-      "total_bars": 4456,
+      "total_bars": 8932,
       "start_time": "2026-11-30 09:01",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 131815.0,
-      "latest_oi": 2084,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 129337.0,
+      "latest_oi": 2179,
       "file": "data/mcx_vault/contract_wise/MCX_GOLD27APRFUT_1m_contract_wise.parquet"
     },
     {
@@ -691,11 +711,11 @@
       "commodity": "GOLD",
       "expiry": "27FEB",
       "status": "active",
-      "total_bars": 70704,
+      "total_bars": 75184,
       "start_time": "2026-07-20 12:39",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 130181.0,
-      "latest_oi": 12495,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 127750.0,
+      "latest_oi": 12645,
       "file": "data/mcx_vault/contract_wise/MCX_GOLD27FEBFUT_1m_contract_wise.parquet"
     },
     {
@@ -727,11 +747,11 @@
       "commodity": "GOLDM",
       "expiry": "27FEB",
       "status": "active",
-      "total_bars": 60084,
+      "total_bars": 64564,
       "start_time": "2026-08-07 09:16",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 130217.0,
-      "latest_oi": 11168,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 127775.0,
+      "latest_oi": 13045,
       "file": "data/mcx_vault/contract_wise/MCX_GOLDM27FEBFUT_1m_contract_wise.parquet"
     },
     {
@@ -739,11 +759,11 @@
       "commodity": "GOLDM",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 92161,
+      "total_bars": 96641,
       "start_time": "2026-07-06 09:06",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 129109.0,
-      "latest_oi": 39982,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 126780.0,
+      "latest_oi": 40777,
       "file": "data/mcx_vault/contract_wise/MCX_GOLDM27JANFUT_1m_contract_wise.parquet"
     },
     {
@@ -763,11 +783,11 @@
       "commodity": "GOLDPETAL",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 96231,
+      "total_bars": 100700,
       "start_time": "2026-07-01 09:01",
-      "end_time": "2026-12-04 23:49",
-      "latest_close": 13003.0,
-      "latest_oi": 162362,
+      "end_time": "2026-12-11 23:43",
+      "latest_close": 12767.0,
+      "latest_oi": 163558,
       "file": "data/mcx_vault/contract_wise/MCX_GOLDPETAL26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -811,11 +831,11 @@
       "commodity": "GOLDPETAL",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 66379,
+      "total_bars": 70843,
       "start_time": "2026-08-03 09:01",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 13118.0,
-      "latest_oi": 75660,
+      "end_time": "2026-12-11 23:43",
+      "latest_close": 12877.0,
+      "latest_oi": 82260,
       "file": "data/mcx_vault/contract_wise/MCX_GOLDPETAL27JANFUT_1m_contract_wise.parquet"
     },
     {
@@ -847,11 +867,11 @@
       "commodity": "GOLDTEN",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 91672,
+      "total_bars": 96136,
       "start_time": "2026-07-01 10:38",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 129511.0,
-      "latest_oi": 22983,
+      "end_time": "2026-12-11 23:43",
+      "latest_close": 127253.0,
+      "latest_oi": 22782,
       "file": "data/mcx_vault/contract_wise/MCX_GOLDTEN26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -883,11 +903,11 @@
       "commodity": "GOLDTEN",
       "expiry": "27APR",
       "status": "active",
-      "total_bars": 21461,
+      "total_bars": 25936,
       "start_time": "2026-11-02 09:09",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 133500.0,
-      "latest_oi": 1523,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 131200.0,
+      "latest_oi": 1839,
       "file": "data/mcx_vault/contract_wise/MCX_GOLDTEN27APRFUT_1m_contract_wise.parquet"
     },
     {
@@ -895,11 +915,11 @@
       "commodity": "GOLDTEN",
       "expiry": "27FEB",
       "status": "active",
-      "total_bars": 57849,
+      "total_bars": 62324,
       "start_time": "2026-09-01 09:06",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 131541.0,
-      "latest_oi": 5796,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 129100.0,
+      "latest_oi": 7681,
       "file": "data/mcx_vault/contract_wise/MCX_GOLDTEN27FEBFUT_1m_contract_wise.parquet"
     },
     {
@@ -907,11 +927,11 @@
       "commodity": "GOLDTEN",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 65081,
+      "total_bars": 69545,
       "start_time": "2026-08-03 18:16",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 130700.0,
-      "latest_oi": 13559,
+      "end_time": "2026-12-11 23:43",
+      "latest_close": 128126.0,
+      "latest_oi": 12880,
       "file": "data/mcx_vault/contract_wise/MCX_GOLDTEN27JANFUT_1m_contract_wise.parquet"
     },
     {
@@ -919,11 +939,11 @@
       "commodity": "GOLDTEN",
       "expiry": "27MAR",
       "status": "active",
-      "total_bars": 38701,
+      "total_bars": 43175,
       "start_time": "2026-10-01 09:31",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 132551.0,
-      "latest_oi": 2060,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 130120.0,
+      "latest_oi": 2637,
       "file": "data/mcx_vault/contract_wise/MCX_GOLDTEN27MARFUT_1m_contract_wise.parquet"
     },
     {
@@ -931,11 +951,11 @@
       "commodity": "GOLDTEN",
       "expiry": "27MAY",
       "status": "active",
-      "total_bars": 3570,
+      "total_bars": 8025,
       "start_time": "2026-12-01 09:04",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 134400.0,
-      "latest_oi": 115,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 132190.0,
+      "latest_oi": 430,
       "file": "data/mcx_vault/contract_wise/MCX_GOLDTEN27MAYFUT_1m_contract_wise.parquet"
     },
     {
@@ -943,11 +963,11 @@
       "commodity": "LEAD",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 13657,
+      "total_bars": 18127,
       "start_time": "2026-11-06 17:01",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 192.6,
-      "latest_oi": 176,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 192.2,
+      "latest_oi": 244,
       "file": "data/mcx_vault/contract_wise/MCX_LEAD26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -979,11 +999,11 @@
       "commodity": "LEAD",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 1594,
+      "total_bars": 2862,
       "start_time": "2026-11-23 10:37",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 193.6,
-      "latest_oi": 9,
+      "end_time": "2026-12-11 10:07",
+      "latest_close": 193.15,
+      "latest_oi": 14,
       "file": "data/mcx_vault/contract_wise/MCX_LEAD27JANFUT_1m_contract_wise.parquet"
     },
     {
@@ -991,11 +1011,11 @@
       "commodity": "LEADMINI",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 19181,
+      "total_bars": 23564,
       "start_time": "2026-10-29 19:47",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 194.5,
-      "latest_oi": 603,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 197.6,
+      "latest_oi": 550,
       "file": "data/mcx_vault/contract_wise/MCX_LEADMINI26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -1027,23 +1047,35 @@
       "commodity": "LEADMINI",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 1007,
+      "total_bars": 4524,
       "start_time": "2026-11-26 20:42",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 194.35,
-      "latest_oi": 2,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 197.25,
+      "latest_oi": 55,
       "file": "data/mcx_vault/contract_wise/MCX_LEADMINI27JANFUT_1m_contract_wise.parquet"
+    },
+    {
+      "symbol": "MCX:MCXBULLDEX26DECFUT",
+      "commodity": "MCXBULLDEX",
+      "expiry": "26DEC",
+      "status": "active",
+      "total_bars": 554,
+      "start_time": "2026-12-11 14:41",
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 26940.0,
+      "latest_oi": 0,
+      "file": "data/mcx_vault/contract_wise/MCX_MCXBULLDEX26DECFUT_1m_contract_wise.parquet"
     },
     {
       "symbol": "MCX:MENTHAOIL26DECFUT",
       "commodity": "MENTHAOIL",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 31637,
+      "total_bars": 36067,
       "start_time": "2026-10-06 16:05",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 1321.0,
-      "latest_oi": 554,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 1319.5,
+      "latest_oi": 433,
       "file": "data/mcx_vault/contract_wise/MCX_MENTHAOIL26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -1071,15 +1103,27 @@
       "file": "data/mcx_vault/contract_wise/MCX_MENTHAOIL26OCTFUT_1m_contract_wise.parquet"
     },
     {
+      "symbol": "MCX:MENTHAOIL27FEBFUT",
+      "commodity": "MENTHAOIL",
+      "expiry": "27FEB",
+      "status": "active",
+      "total_bars": 1204,
+      "start_time": "2026-12-09 15:52",
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 1354.8,
+      "latest_oi": 5,
+      "file": "data/mcx_vault/contract_wise/MCX_MENTHAOIL27FEBFUT_1m_contract_wise.parquet"
+    },
+    {
       "symbol": "MCX:MENTHAOIL27JANFUT",
       "commodity": "MENTHAOIL",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 6287,
+      "total_bars": 10504,
       "start_time": "2026-11-25 11:43",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 1336.5,
-      "latest_oi": 136,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 1333.1,
+      "latest_oi": 251,
       "file": "data/mcx_vault/contract_wise/MCX_MENTHAOIL27JANFUT_1m_contract_wise.parquet"
     },
     {
@@ -1087,11 +1131,11 @@
       "commodity": "NATGASMINI",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 97741,
+      "total_bars": 102222,
       "start_time": "2026-06-26 21:01",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 332.4,
-      "latest_oi": 38657,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 375.8,
+      "latest_oi": 41977,
       "file": "data/mcx_vault/contract_wise/MCX_NATGASMINI26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -1123,11 +1167,11 @@
       "commodity": "NATGASMINI",
       "expiry": "27APR",
       "status": "active",
-      "total_bars": 11976,
+      "total_bars": 16446,
       "start_time": "2026-10-28 13:55",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 232.2,
-      "latest_oi": 317,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 238.8,
+      "latest_oi": 552,
       "file": "data/mcx_vault/contract_wise/MCX_NATGASMINI27APRFUT_1m_contract_wise.parquet"
     },
     {
@@ -1135,11 +1179,11 @@
       "commodity": "NATGASMINI",
       "expiry": "27FEB",
       "status": "active",
-      "total_bars": 59499,
+      "total_bars": 63980,
       "start_time": "2026-08-27 18:50",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 228.5,
-      "latest_oi": 16298,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 240.5,
+      "latest_oi": 14462,
       "file": "data/mcx_vault/contract_wise/MCX_NATGASMINI27FEBFUT_1m_contract_wise.parquet"
     },
     {
@@ -1147,11 +1191,11 @@
       "commodity": "NATGASMINI",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 75469,
+      "total_bars": 79950,
       "start_time": "2026-07-30 21:39",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 293.0,
-      "latest_oi": 27133,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 323.5,
+      "latest_oi": 27430,
       "file": "data/mcx_vault/contract_wise/MCX_NATGASMINI27JANFUT_1m_contract_wise.parquet"
     },
     {
@@ -1159,11 +1203,11 @@
       "commodity": "NATGASMINI",
       "expiry": "27MAR",
       "status": "active",
-      "total_bars": 38756,
+      "total_bars": 43223,
       "start_time": "2026-09-29 11:39",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 228.2,
-      "latest_oi": 2110,
+      "end_time": "2026-12-11 23:54",
+      "latest_close": 238.5,
+      "latest_oi": 2080,
       "file": "data/mcx_vault/contract_wise/MCX_NATGASMINI27MARFUT_1m_contract_wise.parquet"
     },
     {
@@ -1171,10 +1215,10 @@
       "commodity": "NATGASMINI",
       "expiry": "27MAY",
       "status": "active",
-      "total_bars": 1111,
+      "total_bars": 1115,
       "start_time": "2026-11-26 20:14",
-      "end_time": "2026-12-03 19:51",
-      "latest_close": 230.0,
+      "end_time": "2026-12-07 23:21",
+      "latest_close": 226.7,
       "latest_oi": 7,
       "file": "data/mcx_vault/contract_wise/MCX_NATGASMINI27MAYFUT_1m_contract_wise.parquet"
     },
@@ -1183,11 +1227,11 @@
       "commodity": "NATURALGAS",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 87762,
+      "total_bars": 92242,
       "start_time": "2026-06-29 18:19",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 332.5,
-      "latest_oi": 21492,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 376.1,
+      "latest_oi": 26729,
       "file": "data/mcx_vault/contract_wise/MCX_NATURALGAS26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -1219,11 +1263,11 @@
       "commodity": "NATURALGAS",
       "expiry": "27APR",
       "status": "active",
-      "total_bars": 6127,
+      "total_bars": 10222,
       "start_time": "2026-11-02 17:56",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 232.4,
-      "latest_oi": 54,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 240.0,
+      "latest_oi": 142,
       "file": "data/mcx_vault/contract_wise/MCX_NATURALGAS27APRFUT_1m_contract_wise.parquet"
     },
     {
@@ -1231,11 +1275,11 @@
       "commodity": "NATURALGAS",
       "expiry": "27FEB",
       "status": "active",
-      "total_bars": 57667,
+      "total_bars": 62147,
       "start_time": "2026-08-27 10:47",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 228.3,
-      "latest_oi": 12084,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 240.5,
+      "latest_oi": 12515,
       "file": "data/mcx_vault/contract_wise/MCX_NATURALGAS27FEBFUT_1m_contract_wise.parquet"
     },
     {
@@ -1243,11 +1287,11 @@
       "commodity": "NATURALGAS",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 59516,
+      "total_bars": 63996,
       "start_time": "2026-08-24 14:20",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 292.9,
-      "latest_oi": 16621,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 323.7,
+      "latest_oi": 14157,
       "file": "data/mcx_vault/contract_wise/MCX_NATURALGAS27JANFUT_1m_contract_wise.parquet"
     },
     {
@@ -1255,11 +1299,11 @@
       "commodity": "NATURALGAS",
       "expiry": "27MAR",
       "status": "active",
-      "total_bars": 27260,
+      "total_bars": 31739,
       "start_time": "2026-09-29 23:22",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 228.5,
-      "latest_oi": 685,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 238.4,
+      "latest_oi": 617,
       "file": "data/mcx_vault/contract_wise/MCX_NATURALGAS27MARFUT_1m_contract_wise.parquet"
     },
     {
@@ -1267,10 +1311,10 @@
       "commodity": "NATURALGAS",
       "expiry": "27MAY",
       "status": "active",
-      "total_bars": 14,
+      "total_bars": 33,
       "start_time": "2026-12-01 09:19",
-      "end_time": "2026-12-04 18:52",
-      "latest_close": 224.9,
+      "end_time": "2026-12-11 21:47",
+      "latest_close": 229.2,
       "latest_oi": 0,
       "file": "data/mcx_vault/contract_wise/MCX_NATURALGAS27MAYFUT_1m_contract_wise.parquet"
     },
@@ -1411,11 +1455,11 @@
       "commodity": "SILVER",
       "expiry": "27MAR",
       "status": "active",
-      "total_bars": 87388,
+      "total_bars": 91868,
       "start_time": "2026-07-06 18:51",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 162418.0,
-      "latest_oi": 16528,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 153629.0,
+      "latest_oi": 17813,
       "file": "data/mcx_vault/contract_wise/MCX_SILVER27MARFUT_1m_contract_wise.parquet"
     },
     {
@@ -1423,11 +1467,11 @@
       "commodity": "SILVER",
       "expiry": "27MAY",
       "status": "active",
-      "total_bars": 53938,
+      "total_bars": 58390,
       "start_time": "2026-07-30 14:13",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 165675.0,
-      "latest_oi": 365,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 156800.0,
+      "latest_oi": 500,
       "file": "data/mcx_vault/contract_wise/MCX_SILVER27MAYFUT_1m_contract_wise.parquet"
     },
     {
@@ -1447,11 +1491,11 @@
       "commodity": "SILVERM",
       "expiry": "27APR",
       "status": "active",
-      "total_bars": 96443,
+      "total_bars": 100923,
       "start_time": "2026-05-29 17:29",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 167431.0,
-      "latest_oi": 3214,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 158768.0,
+      "latest_oi": 3904,
       "file": "data/mcx_vault/contract_wise/MCX_SILVERM27APRFUT_1m_contract_wise.parquet"
     },
     {
@@ -1471,11 +1515,11 @@
       "commodity": "SILVERM",
       "expiry": "27FEB",
       "status": "active",
-      "total_bars": 129954,
+      "total_bars": 134434,
       "start_time": "2026-04-29 19:05",
-      "end_time": "2026-12-04 23:48",
-      "latest_close": 163780.0,
-      "latest_oi": 34705,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 155111.0,
+      "latest_oi": 36153,
       "file": "data/mcx_vault/contract_wise/MCX_SILVERM27FEBFUT_1m_contract_wise.parquet"
     },
     {
@@ -1519,11 +1563,11 @@
       "commodity": "SILVERMIC",
       "expiry": "27APR",
       "status": "active",
-      "total_bars": 76213,
+      "total_bars": 80682,
       "start_time": "2026-08-03 09:06",
-      "end_time": "2026-12-04 23:49",
-      "latest_close": 167323.0,
-      "latest_oi": 15196,
+      "end_time": "2026-12-11 23:43",
+      "latest_close": 158800.0,
+      "latest_oi": 16879,
       "file": "data/mcx_vault/contract_wise/MCX_SILVERMIC27APRFUT_1m_contract_wise.parquet"
     },
     {
@@ -1543,11 +1587,11 @@
       "commodity": "SILVERMIC",
       "expiry": "27FEB",
       "status": "active",
-      "total_bars": 114832,
+      "total_bars": 119301,
       "start_time": "2026-06-01 10:01",
-      "end_time": "2026-12-04 23:49",
-      "latest_close": 163740.0,
-      "latest_oi": 96022,
+      "end_time": "2026-12-11 23:43",
+      "latest_close": 155231.0,
+      "latest_oi": 104991,
       "file": "data/mcx_vault/contract_wise/MCX_SILVERMIC27FEBFUT_1m_contract_wise.parquet"
     },
     {
@@ -1579,11 +1623,11 @@
       "commodity": "ZINC",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 35502,
+      "total_bars": 39976,
       "start_time": "2026-10-01 21:48",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 360.45,
-      "latest_oi": 2304,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 351.75,
+      "latest_oi": 2269,
       "file": "data/mcx_vault/contract_wise/MCX_ZINC26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -1627,11 +1671,11 @@
       "commodity": "ZINC",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 14893,
+      "total_bars": 19271,
       "start_time": "2026-11-03 23:15",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 357.35,
-      "latest_oi": 763,
+      "end_time": "2026-12-11 23:53",
+      "latest_close": 350.6,
+      "latest_oi": 1047,
       "file": "data/mcx_vault/contract_wise/MCX_ZINC27JANFUT_1m_contract_wise.parquet"
     },
     {
@@ -1639,11 +1683,11 @@
       "commodity": "ZINCMINI",
       "expiry": "26DEC",
       "status": "active",
-      "total_bars": 36881,
+      "total_bars": 41345,
       "start_time": "2026-09-28 09:03",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 356.4,
-      "latest_oi": 4421,
+      "end_time": "2026-12-11 23:43",
+      "latest_close": 348.45,
+      "latest_oi": 4137,
       "file": "data/mcx_vault/contract_wise/MCX_ZINCMINI26DECFUT_1m_contract_wise.parquet"
     },
     {
@@ -1687,11 +1731,11 @@
       "commodity": "ZINCMINI",
       "expiry": "27JAN",
       "status": "active",
-      "total_bars": 10919,
+      "total_bars": 15382,
       "start_time": "2026-10-29 11:29",
-      "end_time": "2026-12-04 23:54",
-      "latest_close": 357.85,
-      "latest_oi": 1199,
+      "end_time": "2026-12-11 23:43",
+      "latest_close": 350.75,
+      "latest_oi": 1196,
       "file": "data/mcx_vault/contract_wise/MCX_ZINCMINI27JANFUT_1m_contract_wise.parquet"
     }
   ]
