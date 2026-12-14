@@ -4473,8 +4473,11 @@ async function renderMarketOverviewContext() {
           .then(bars => {
             if (bars && bars.length > 0) {
               const lastBar = bars[bars.length - 1];
+              const prevClose = (typeof window.findPrevSessionClose === 'function')
+                ? window.findPrevSessionClose(bars, lastBar)
+                : null;
               if (typeof window.updateGlobalLiveTimestamp === 'function') {
-                window.updateGlobalLiveTimestamp(lastBar);
+                window.updateGlobalLiveTimestamp(lastBar, prevClose, 'ng');
               }
             }
           })
@@ -4488,7 +4491,7 @@ async function renderMarketOverviewContext() {
                     window.updateGlobalLiveTimestamp({
                       time: latestM1.end,
                       close: window._lastObservedLivePrice
-                    });
+                    }, null, 'ng');
                   }
                 }
               })

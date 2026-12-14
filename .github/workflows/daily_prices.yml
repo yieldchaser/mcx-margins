@@ -89,12 +89,44 @@ jobs:
         run: |
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          git add data/prices.db docs/data/
-          git diff --staged --quiet || git commit -m "data: price update $(date +%Y-%m-%d-%H%M)"
-          git stash --include-untracked
-          git pull --rebase origin main
-          git stash pop || true
-          git push
+          prices_dirty=false
+          git diff --quiet data/prices.db || prices_dirty=true
+          if [ "$prices_dirty" = true ]; then
+            cp data/prices.db /tmp/prices.db.pending
+          fi
+
+          pushed=false
+          for attempt in 1 2 3 4 5; do
+            git add data/prices.db docs/data/
+            if git diff --staged --quiet; then
+              pushed=true
+              break
+            fi
+            git commit -m "data: price update $(date +%Y-%m-%d-%H%M)"
+            if git pull --rebase origin main && git push; then
+              pushed=true
+              break
+            fi
+
+            echo "Push/rebase attempt $attempt conflicted or raced; resetting derived JSONs and re-exporting on latest main..."
+            git rebase --abort 2>/dev/null || true
+            git reset --mixed HEAD~1
+            git checkout -- docs/data/ data/prices.db
+            git clean -fd docs/data/
+            sleep $((attempt * 5))
+            git pull --rebase origin main
+
+            if [ "$prices_dirty" = true ] && [ -f /tmp/prices.db.pending ]; then
+              cp /tmp/prices.db.pending data/prices.db
+            fi
+            python scripts/export_json.py
+            python scripts/build_lod_pyramid.py --incremental
+            python scripts/export_options_chain.py || true
+            python scripts/export_turnover.py || true
+            python scripts/export_return_distribution.py || true
+          done
+          rm -f /tmp/prices.db.pending
+          [ "$pushed" = true ]
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

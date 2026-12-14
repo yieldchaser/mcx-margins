@@ -8,21 +8,31 @@ name: MCX Market Sentinel & Overnight Bridge
 
 on:
   schedule:
-    # Watchdog heartbeats (Mon-Fri):
-    # 03:15 UTC = 08:45 AM IST (Pre-market ignition check)
-    # 03:45 UTC = 09:15 AM IST (Post-open verification)
-    # 04:30 UTC = 10:00 AM IST (Mid-morning verification)
-    # 06:30 UTC = 12:00 PM IST (Noon check)
-    # 11:30 UTC = 17:00 PM IST (Evening US session open check)
-    # 15:30 UTC = 21:00 PM IST (Peak US inventory/volatility window)
-    - cron: '15 3 * * 1-5'
-    - cron: '45 3 * * 1-5'
-    - cron: '30 4 * * 1-5'
-    - cron: '30 6 * * 1-5'
-    - cron: '30 11 * * 1-5'
-    - cron: '30 15 * * 1-5'
-    # Sunday evening bridge to Monday morning
-    - cron: '30 22 * * 0'
+    # Watchdog heartbeats (Mon-Fri, staggered off-peak minutes to avoid :00/:15/:30/:45 queue drops):
+    # 03:17 UTC = 08:47 AM IST (Pre-market ignition check)
+    # 03:47 UTC = 09:17 AM IST (Post-open verification)
+    # 04:29 UTC = 09:59 AM IST (Mid-morning verification)
+    # 06:31 UTC = 12:01 PM IST (Noon check)
+    # 11:29 UTC = 16:59 PM IST (Evening US session open check)
+    # 15:31 UTC = 21:01 PM IST (Peak US inventory/volatility window)
+    - cron: '17 3 * * 1-5'
+    - cron: '47 3 * * 1-5'
+    - cron: '29 4 * * 1-5'
+    - cron: '31 6 * * 1-5'
+    - cron: '29 11 * * 1-5'
+    - cron: '31 15 * * 1-5'
+    # Redundant Sunday -> Monday morning bridge shots (off-peak UTC minutes):
+    # Even if GitHub delays a Sunday afternoon/evening cron by 12-17 hours, it lands Monday pre-market.
+    - cron: '17 7 * * 0'
+    - cron: '43 10 * * 0'
+    - cron: '19 13 * * 0'
+    - cron: '41 16 * * 0'
+    - cron: '23 19 * * 0'
+    - cron: '37 21 * * 0'
+    - cron: '53 22 * * 0'
+    - cron: '11 0 * * 1'
+    - cron: '23 1 * * 1'
+    - cron: '37 2 * * 1'
   repository_dispatch:
     types: [market_sentinel]
   workflow_dispatch:
@@ -109,7 +119,7 @@ jobs:
               target_open = now_ist.replace(hour=8, minute=55, second=0, microsecond=0)
           elif now_ist.weekday() in (0, 1, 2, 3) and total_mins >= close_total_mins - 10:
               target_open = (now_ist + timedelta(days=1)).replace(hour=8, minute=55, second=0, microsecond=0)
-          elif now_ist.weekday() == 6 and total_mins >= 12 * 60:
+          elif now_ist.weekday() == 6 and total_mins >= 21 * 60:
               target_open = (now_ist + timedelta(days=1)).replace(hour=8, minute=55, second=0, microsecond=0)
 
           if target_open is not None:

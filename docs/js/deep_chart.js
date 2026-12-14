@@ -527,34 +527,64 @@
   }
   window.isValidMCXTradeTimestamp = isValidMCXTradeTimestamp;
 
-  function updateGlobalLiveTimestamp(lastBar) {
-    if (!lastBar) return;
-    const priceLabel = document.getElementById('lastPriceUpdated');
-    if (!priceLabel) return;
-    const stalenessDot = document.getElementById('stalenessDot');
-
-    let epoch = null;
-    let closePrice = null;
-
-    if (Array.isArray(lastBar)) {
-      epoch = lastBar[0];
-      closePrice = lastBar[4];
-    } else if (typeof lastBar === 'object') {
-      epoch = lastBar.latest_time !== undefined ? lastBar.latest_time : (lastBar.time !== undefined ? lastBar.time : (lastBar.dt !== undefined ? lastBar.dt : (lastBar.epoch !== undefined ? lastBar.epoch : (lastBar.timestamp !== undefined ? lastBar.timestamp : null))));
-      closePrice = lastBar.close !== undefined ? lastBar.close : (lastBar.c !== undefined ? lastBar.c : (lastBar.value !== undefined ? lastBar.value : (lastBar.price !== undefined ? lastBar.price : null)));
+  function extractBarEpochAndClose(bar) {
+    if (!bar) return { epoch: null, close: null };
+    if (Array.isArray(bar)) {
+      return { epoch: bar[0], close: bar[4] };
     }
+    if (typeof bar === 'object') {
+      const epoch = bar.latest_time !== undefined ? bar.latest_time : (bar.time !== undefined ? bar.time : (bar.dt !== undefined ? bar.dt : (bar.epoch !== undefined ? bar.epoch : (bar.timestamp !== undefined ? bar.timestamp : null))));
+      const close = bar.close !== undefined ? bar.close : (bar.c !== undefined ? bar.c : (bar.value !== undefined ? bar.value : (bar.price !== undefined ? bar.price : null)));
+      return { epoch, close };
+    }
+    return { epoch: null, close: null };
+  }
 
-    if (epoch == null) return;
-
+  function parseEpochDate(epoch) {
+    if (epoch == null) return null;
     let d = null;
     if (typeof epoch === 'number') {
       d = new Date(epoch > 1e11 ? epoch : epoch * 1000);
     } else if (typeof epoch === 'string') {
       d = new Date(epoch);
     }
+    return (!d || isNaN(d.getTime())) ? null : d;
+  }
+
+  function findPrevSessionClose(bars, lastBar) {
+    if (!Array.isArray(bars) || bars.length < 2 || !lastBar) return null;
+    const lastMeta = extractBarEpochAndClose(lastBar);
+    const lastD = parseEpochDate(lastMeta.epoch);
+    if (!lastD) return null;
+    const lastDate = lastD.toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+
+    for (let i = bars.length - 2; i >= 0; i--) {
+      const meta = extractBarEpochAndClose(bars[i]);
+      const bd = parseEpochDate(meta.epoch);
+      if (!bd) continue;
+      const bDate = bd.toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+      if (bDate < lastDate) {
+        const c = Number(meta.close);
+        if (Number.isFinite(c) && c > 0) return c;
+      }
+    }
+    return null;
+  }
+  window.findPrevSessionClose = findPrevSessionClose;
+
+  function updateGlobalLiveTimestamp(lastBar, prevCloseOpt, scopeOpt) {
+    if (!lastBar) return;
+    const priceLabel = document.getElementById('lastPriceUpdated');
+    if (!priceLabel) return;
+    const stalenessDot = document.getElementById('stalenessDot');
+
+    const { epoch, close: closePrice } = extractBarEpochAndClose(lastBar);
+    if (epoch == null) return;
+
+    const d = parseEpochDate(epoch);
 
     // STRICT FIREWALL 1: If date is invalid or NaN, NEVER display 'Invalid Date'!
-    if (!d || isNaN(d.getTime())) return;
+    if (!d) return;
 
     // STRICT FIREWALL 2: Exchange Market Hours & Weekend Sanity Check
     // A market trade timestamp can NEVER occur on Saturday/Sunday or outside 09:00-23:55 IST!
@@ -564,13 +594,13 @@
     }
 
     const barSec = Math.floor(d.getTime() / 1000);
+    const curDate = d.toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
 
     // MONOTONIC WATERMARK GUARD:
     // Never allow a lower-resolution or older bar (e.g. 09:00 Daily or 23:15 15m)
     // to downgrade an already observed higher/fresher timestamp on the active session.
     if (window._maxObservedLiveEpoch) {
       const prevDate = new Date(window._maxObservedLiveEpoch * 1000).toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
-      const curDate = d.toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
       // If the incoming bar is for an older trading day, ignore it.
       if (curDate < prevDate) return;
       // If the incoming bar is for the same trading day, but has an older timestamp, ignore it.
@@ -586,6 +616,29 @@
     }
     const effPrice = (numericClose && numericClose > 0) ? numericClose : window._lastObservedLivePrice;
     const formattedPrice = (effPrice && effPrice > 0) ? ` · ₹${effPrice.toFixed(2)}` : '';
+
+    // Resolve previous session close for directional arrow (vs last close)
+    const scopeKey = (typeof scopeOpt === 'string' && scopeOpt)
+      ? scopeOpt
+      : (activeContractMode === 'continuous' ? activeContractSym : activeContractMode);
+    window._lastCloseByScope = window._lastCloseByScope || {};
+    let prevClose = null;
+    const numericPrev = Number(prevCloseOpt);
+    if (prevCloseOpt != null && Number.isFinite(numericPrev) && numericPrev > 0) {
+      prevClose = numericPrev;
+      window._lastCloseByScope[`${scopeKey}|${curDate}`] = prevClose;
+    } else {
+      if (activeContractMode === 'continuous') {
+        const sCache = cache[activeContractSym] || cache.ng;
+        if (sCache && Array.isArray(sCache.daily)) {
+          prevClose = findPrevSessionClose(sCache.daily, lastBar);
+          if (prevClose) window._lastCloseByScope[`${scopeKey}|${curDate}`] = prevClose;
+        }
+      }
+      if (!prevClose) {
+        prevClose = window._lastCloseByScope[`${scopeKey}|${curDate}`] || null;
+      }
+    }
 
     const dateStr = d.toLocaleDateString('en-IN', { timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short' });
     const timeStr = d.toLocaleTimeString('en-IN', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit', hour12: false });
@@ -605,6 +658,29 @@
     }
 
     priceLabel.textContent = `${session.label}: ${dateStr} ${timeStr} IST${formattedPrice}`;
+    if (effPrice && effPrice > 0 && prevClose && prevClose > 0) {
+      const diff = effPrice - prevClose;
+      const pct = (diff / prevClose) * 100;
+      const arrowSpan = document.createElement('span');
+      arrowSpan.style.marginLeft = '4px';
+      arrowSpan.style.fontSize = '11px';
+      if (diff > 0.005) {
+        arrowSpan.textContent = '▲';
+        arrowSpan.style.color = '#3fb950';
+        priceLabel.title = `Live ₹${effPrice.toFixed(2)} vs last close ₹${prevClose.toFixed(2)} (+₹${diff.toFixed(2)} / +${pct.toFixed(2)}%)`;
+      } else if (diff < -0.005) {
+        arrowSpan.textContent = '▼';
+        arrowSpan.style.color = '#f85149';
+        priceLabel.title = `Live ₹${effPrice.toFixed(2)} vs last close ₹${prevClose.toFixed(2)} (-₹${Math.abs(diff).toFixed(2)} / ${pct.toFixed(2)}%)`;
+      } else {
+        arrowSpan.textContent = '→';
+        arrowSpan.style.color = '#8b949e';
+        priceLabel.title = `Live ₹${effPrice.toFixed(2)} unchanged vs last close ₹${prevClose.toFixed(2)}`;
+      }
+      priceLabel.appendChild(arrowSpan);
+    } else {
+      priceLabel.title = '';
+    }
   }
   window.updateGlobalLiveTimestamp = updateGlobalLiveTimestamp;
 
@@ -657,7 +733,7 @@
     // Ensure today's daily bar dynamically reflects the latest available intraday trade time
     if (cleanBars.length > 0) {
       const lastBar = cleanBars[cleanBars.length - 1];
-      updateGlobalLiveTimestamp(lastBar);
+      updateGlobalLiveTimestamp(lastBar, findPrevSessionClose(cleanBars, lastBar));
     }
 
     if (fit) {
@@ -709,7 +785,10 @@
 
     currentResolution = '15m';
     updateBadges('15-Minute (Swing)', `${cleanBars.length.toLocaleString()} bars`);
-    if (cleanBars.length > 0) updateGlobalLiveTimestamp(cleanBars[cleanBars.length - 1]);
+    if (cleanBars.length > 0) {
+      const lastBar = cleanBars[cleanBars.length - 1];
+      updateGlobalLiveTimestamp(lastBar, findPrevSessionClose(cleanBars, lastBar));
+    }
   }
 
   async function load1mTier(fromTs, toTs) {
@@ -779,7 +858,10 @@
 
     currentResolution = '1m';
     updateBadges('1-Minute (Microstructure)', `${cleanBars.length.toLocaleString()} bars`);
-    if (cleanBars.length > 0) updateGlobalLiveTimestamp(cleanBars[cleanBars.length - 1]);
+    if (cleanBars.length > 0) {
+      const lastBar = cleanBars[cleanBars.length - 1];
+      updateGlobalLiveTimestamp(lastBar, findPrevSessionClose(cleanBars, lastBar));
+    }
   }
 
   // ── Client-side Silent Live Polling (60-second Interval) ──
@@ -814,7 +896,7 @@
                 chart.timeScale().setVisibleRange(curRange);
               }
             } else if (freshLast) {
-              updateGlobalLiveTimestamp(freshLast);
+              updateGlobalLiveTimestamp(freshLast, findPrevSessionClose(freshBars, freshLast));
             }
           }
         } catch (e) {}
@@ -848,7 +930,7 @@
               chart.timeScale().setVisibleRange(curRange);
             }
           } else if (freshLast) {
-            updateGlobalLiveTimestamp(freshLast);
+            updateGlobalLiveTimestamp(freshLast, findPrevSessionClose(freshBars, freshLast));
           }
         }
       } catch (e) {}
@@ -871,7 +953,7 @@
               chart.timeScale().setVisibleRange(curRange);
             }
           } else if (freshLast) {
-            updateGlobalLiveTimestamp(freshLast);
+            updateGlobalLiveTimestamp(freshLast, findPrevSessionClose(freshBars, freshLast));
           }
         }
       } catch (e) {}
@@ -1060,7 +1142,10 @@
     currentResolution = res;
     const resLabel = res === '1m' ? '1-Minute (Microstructure)' : (res === '15m' ? '15-Minute (Swing)' : 'Daily (Lifecycle)');
     updateBadges(resLabel, `${cleanBars.length.toLocaleString()} bars`);
-    if (cleanBars.length > 0) updateGlobalLiveTimestamp(cleanBars[cleanBars.length - 1]);
+    if (cleanBars.length > 0) {
+      const lastBar = cleanBars[cleanBars.length - 1];
+      updateGlobalLiveTimestamp(lastBar, findPrevSessionClose(cleanBars, lastBar));
+    }
   }
 
   async function loadContractData(sym, expiry) {
