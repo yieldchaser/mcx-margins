@@ -8,8 +8,8 @@
       "p_flat": 0.441,
       "days_since_change": 0,
       "vol_cushion_pct": 32.0,
-      "hike_trigger_up_price": 383.13,
-      "hike_trigger_dn_price": 341.47,
+      "hike_trigger_up_price": 353.79,
+      "hike_trigger_dn_price": 315.32,
       "hike_trigger_pct": 5.76,
       "hike_locked": false
     },
@@ -21,8 +21,8 @@
       "p_flat": 0.516,
       "days_since_change": 0,
       "vol_cushion_pct": 4.8,
-      "hike_trigger_up_price": 328.12,
-      "hike_trigger_dn_price": 293.07,
+      "hike_trigger_up_price": 308.22,
+      "hike_trigger_dn_price": 275.31,
       "hike_trigger_pct": 5.65,
       "hike_locked": false
     },
@@ -34,8 +34,8 @@
       "p_flat": 0.98,
       "days_since_change": 17,
       "vol_cushion_pct": -22.6,
-      "hike_trigger_up_price": 245.63,
-      "hike_trigger_dn_price": 214.62,
+      "hike_trigger_up_price": 239.0,
+      "hike_trigger_dn_price": 208.82,
       "hike_trigger_pct": 6.75,
       "hike_locked": false
     },
@@ -47,8 +47,8 @@
       "p_flat": 0.98,
       "days_since_change": 14,
       "vol_cushion_pct": -23.6,
-      "hike_trigger_up_price": 244.49,
-      "hike_trigger_dn_price": 213.18,
+      "hike_trigger_up_price": 239.14,
+      "hike_trigger_dn_price": 208.51,
       "hike_trigger_pct": 6.85,
       "hike_locked": false
     },
@@ -60,8 +60,8 @@
       "p_flat": 0.98,
       "days_since_change": 17,
       "vol_cushion_pct": -28.7,
-      "hike_trigger_up_price": 251.84,
-      "hike_trigger_dn_price": 217.61,
+      "hike_trigger_up_price": 245.82,
+      "hike_trigger_dn_price": 212.4,
       "hike_trigger_pct": 7.31,
       "hike_locked": false
     },
@@ -73,8 +73,8 @@
       "p_flat": 0.084,
       "days_since_change": 0,
       "vol_cushion_pct": -9.3,
-      "hike_trigger_up_price": 240.56,
-      "hike_trigger_dn_price": 215.34,
+      "hike_trigger_up_price": 237.81,
+      "hike_trigger_dn_price": 212.88,
       "hike_trigger_pct": 5.54,
       "hike_locked": false
     }
@@ -85,14 +85,14 @@
   "coefficients": {
     "hike": {
       "coef": [
-        -0.025884731089311813,
-        -0.0014148297039167784,
-        0.023742489025123943,
-        0.013659474030853791,
-        -3.4013711297470777,
-        -0.023425918024599184
+        -0.025885054647221437,
+        -0.0014122795982854201,
+        0.02374250723869472,
+        0.013659467667508939,
+        -3.401372585737247,
+        -0.02342558239575884
       ],
-      "intercept": -2.0199135194227895,
+      "intercept": -2.0199152559519007,
       "features": [
         "margin_pct",
         "vol_pct",
@@ -104,14 +104,14 @@
     },
     "cut": {
       "coef": [
-        0.027386004091604823,
-        0.004059909348562379,
-        -0.046565790168517994,
-        0.052759396953655203,
-        -3.3329968521633995,
-        -0.0055316312640155425
+        0.027385943602996666,
+        0.0040603571381195944,
+        -0.04656578991631747,
+        0.05275939668296094,
+        -3.3329969631791685,
+        -0.005531572686414975
       ],
-      "intercept": -4.63487582320433,
+      "intercept": -4.634876066164108,
       "features": [
         "margin_pct",
         "vol_pct",

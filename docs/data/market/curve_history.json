@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T17:37:44Z",
+  "generated_at": "2026-12-17T22:30:37Z",
   "symbols": {
     "NATURALGAS": [
       {
@@ -86923,6 +86923,23 @@
         "active_contracts": 6,
         "liquidity_concentration": 60.5,
         "curve_state": "backwardation"
+      },
+      {
+        "date": "2026-12-17",
+        "series_scope": "active_curve",
+        "front_expiry": "28DEC2026",
+        "second_expiry": "25JAN2027",
+        "back_expiry": "25MAY2027",
+        "front_close": 334.0,
+        "second_close": 291.3,
+        "back_close": 225.0,
+        "front_second_spread": -42.7,
+        "front_back_spread": -109.0,
+        "front_back_tension_pct": -32.635,
+        "roll_yield_pct": 12.784,
+        "active_contracts": 6,
+        "liquidity_concentration": 56.7,
+        "curve_state": "backwardation"
       }
     ],
     "NATGASMINI": [
@@ -103346,6 +103363,23 @@
         "roll_yield_pct": 14.238,
         "active_contracts": 6,
         "liquidity_concentration": 58.1,
+        "curve_state": "backwardation"
+      },
+      {
+        "date": "2026-12-17",
+        "series_scope": "active_curve",
+        "front_expiry": "28DEC2026",
+        "second_expiry": "25JAN2027",
+        "back_expiry": "25MAY2027",
+        "front_close": 334.0,
+        "second_close": 291.3,
+        "back_close": 238.3,
+        "front_second_spread": -42.7,
+        "front_back_spread": -95.7,
+        "front_back_tension_pct": -28.653,
+        "roll_yield_pct": 12.784,
+        "active_contracts": 6,
+        "liquidity_concentration": 53.6,
         "curve_state": "backwardation"
       }
     ]
