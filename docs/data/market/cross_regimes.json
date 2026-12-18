@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T17:21:56Z",
+  "generated_at": "2026-12-18T22:28:19Z",
   "series_scope": "front_month",
   "symbols": {
     "NATURALGAS": {
@@ -56086,22 +56086,22 @@
           "rolling_realized_vol_20d": 62.404,
           "initial_margin_pct": 19.86,
           "liquidity_score": 71.1
+        },
+        {
+          "date": "2026-12-18",
+          "series_scope": "front_month",
+          "matched_expiry": "28DEC2026",
+          "vol_regime": "ELEVATED",
+          "margin_regime": "ELEVATED",
+          "liquidity_regime": "NORMAL",
+          "funding_friction_score": 73.9,
+          "return_1d_pct": -1.018,
+          "rolling_realized_vol_20d": 62.47,
+          "initial_margin_pct": 23.15,
+          "liquidity_score": 46.4
         }
       ],
       "event_windows": [
-        {
-          "date": "2025-12-26",
-          "matched_expiry": "26DEC2025",
-          "events": [
-            "volume_shock",
-            "oi_shift"
-          ],
-          "margin_change_1d": -0.29,
-          "return_1d_pct": 3.9758,
-          "volume_z_20d": -2.826,
-          "oi_change_pct": -51.058,
-          "funding_friction_score": 92.1
-        },
         {
           "date": "2025-12-29",
           "matched_expiry": "27JAN2026",
@@ -58340,26 +58340,39 @@
           "volume_z_20d": 0.383,
           "oi_change_pct": 19.131,
           "funding_friction_score": 62.9
+        },
+        {
+          "date": "2026-12-18",
+          "matched_expiry": "28DEC2026",
+          "events": [
+            "margin_hike",
+            "oi_shift"
+          ],
+          "margin_change_1d": 3.29,
+          "return_1d_pct": -1.018,
+          "volume_z_20d": -0.566,
+          "oi_change_pct": -12.033,
+          "funding_friction_score": 73.9
         }
       ],
       "correlations": {
         "lag_0": {
-          "price_return": 0.0489,
-          "realized_vol_20d": 0.0126,
-          "volume_z_20d": 0.1131,
-          "oi_change_pct": -0.1887
+          "price_return": 0.0487,
+          "realized_vol_20d": 0.0129,
+          "volume_z_20d": 0.1129,
+          "oi_change_pct": -0.1886
         },
         "lag_1": {
-          "price_return": 0.0307,
-          "realized_vol_20d": -0.0661,
+          "price_return": 0.0295,
+          "realized_vol_20d": -0.0657,
           "volume_z_20d": 0.1296,
           "oi_change_pct": 0.0271
         },
         "lag_5": {
-          "price_return": 0.004,
-          "realized_vol_20d": -0.066,
-          "volume_z_20d": -0.0053,
-          "oi_change_pct": 0.0033
+          "price_return": 0.0042,
+          "realized_vol_20d": -0.0657,
+          "volume_z_20d": -0.005,
+          "oi_change_pct": 0.0032
         }
       }
     },
@@ -70935,24 +70948,22 @@
           "rolling_realized_vol_20d": 62.36,
           "initial_margin_pct": 19.76,
           "liquidity_score": 69.2
+        },
+        {
+          "date": "2026-12-18",
+          "series_scope": "front_month",
+          "matched_expiry": "28DEC2026",
+          "vol_regime": "ELEVATED",
+          "margin_regime": "ELEVATED",
+          "liquidity_regime": "CALM",
+          "funding_friction_score": 67.8,
+          "return_1d_pct": -0.9581,
+          "rolling_realized_vol_20d": 62.415,
+          "initial_margin_pct": 23.08,
+          "liquidity_score": 46.6
         }
       ],
       "event_windows": [
-        {
-          "date": "2025-12-11",
-          "matched_expiry": "26DEC2025",
-          "events": [
-            "margin_hike",
-            "oi_shift",
-            "vol_regime_flip",
-            "margin_regime_flip"
-          ],
-          "margin_change_1d": 4.33,
-          "return_1d_pct": -9.3869,
-          "volume_z_20d": 0.075,
-          "oi_change_pct": 23.433,
-          "funding_friction_score": 67.5
-        },
         {
           "date": "2025-12-18",
           "matched_expiry": "26DEC2025",
@@ -73193,26 +73204,40 @@
           "volume_z_20d": 0.06,
           "oi_change_pct": 18.431,
           "funding_friction_score": 51.7
+        },
+        {
+          "date": "2026-12-18",
+          "matched_expiry": "28DEC2026",
+          "events": [
+            "margin_hike",
+            "oi_shift",
+            "margin_regime_flip"
+          ],
+          "margin_change_1d": 3.32,
+          "return_1d_pct": -0.9581,
+          "volume_z_20d": -0.701,
+          "oi_change_pct": -11.127,
+          "funding_friction_score": 67.8
         }
       ],
       "correlations": {
         "lag_0": {
-          "price_return": 0.1305,
-          "realized_vol_20d": 0.0153,
-          "volume_z_20d": 0.0241,
+          "price_return": 0.13,
+          "realized_vol_20d": 0.0156,
+          "volume_z_20d": 0.0232,
           "oi_change_pct": -0.2553
         },
         "lag_1": {
-          "price_return": -0.0272,
-          "realized_vol_20d": -0.0735,
-          "volume_z_20d": 0.18,
-          "oi_change_pct": 0.04
+          "price_return": -0.0299,
+          "realized_vol_20d": -0.073,
+          "volume_z_20d": 0.1798,
+          "oi_change_pct": 0.0399
         },
         "lag_5": {
-          "price_return": 0.0298,
-          "realized_vol_20d": -0.0687,
-          "volume_z_20d": 0.0518,
-          "oi_change_pct": 0.0097
+          "price_return": 0.0301,
+          "realized_vol_20d": -0.0685,
+          "volume_z_20d": 0.0525,
+          "oi_change_pct": 0.0093
         }
       }
     }
