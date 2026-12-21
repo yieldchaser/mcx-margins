@@ -19358,5 +19358,25 @@
     "annualized_volatility": 0.56502,
     "vamb_safety_shield_pct": 0.1413,
     "vamb_leverage_ceiling": 2.5
+  },
+  {
+    "date": "2026-12-21",
+    "symbol": "NATGASMINI",
+    "expiry": "28DEC2026",
+    "dte": 7,
+    "initial_margin_pct": 22.39,
+    "max_intraday_margin_pct": 22.39,
+    "total_margin_pct": 27.39,
+    "elm_pct": 1.25,
+    "tender_margin_pct": 5.0,
+    "delivery_margin_pct": 0.0,
+    "additional_long_margin_pct": 0.0,
+    "additional_short_margin_pct": 0.0,
+    "special_long_margin_pct": 0.0,
+    "special_short_margin_pct": 0.0,
+    "daily_volatility": 0.034728,
+    "annualized_volatility": 0.549098,
+    "vamb_safety_shield_pct": 0.1373,
+    "vamb_leverage_ceiling": 2.5
   }
 ]
