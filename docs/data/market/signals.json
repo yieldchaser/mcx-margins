@@ -1,76 +1,76 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "short_latency_risk_score": "NORMAL",
   "signals": [
     {
       "id": "price_momentum",
       "symbol": "NATURALGAS",
       "label": "Price Momentum",
-      "score": 100,
+      "score": 86,
       "severity": "HIGH",
       "direction": "DOWN",
       "lookback": "5 trading days",
       "features": {
-        "return_1d_pct": -1.754,
-        "return_5d_pct": -9.324
+        "return_1d_pct": 2.217,
+        "return_5d_pct": -5.896
       },
-      "reason": "NATURALGAS front-month price is down over 5 sessions with -9.32% return."
+      "reason": "NATURALGAS front-month price is down over 5 sessions with -5.90% return."
     },
     {
       "id": "volume_shock",
       "symbol": "NATURALGAS",
       "label": "Volume Normal",
-      "score": 18,
+      "score": 34,
       "severity": "LOW",
       "direction": "DOWN",
       "lookback": "20 trading days",
       "features": {
-        "volume_lots": 108115,
-        "volume_z_20d": -0.605
+        "volume_lots": 90038,
+        "volume_z_20d": -1.128
       },
-      "reason": "Latest volume is -0.60 standard deviations from its 20-day baseline."
+      "reason": "Latest volume is -1.13 standard deviations from its 20-day baseline."
     },
     {
       "id": "open_interest_shift",
       "symbol": "NATURALGAS",
       "label": "Open Interest Shift",
-      "score": 54,
-      "severity": "MEDIUM",
+      "score": 94,
+      "severity": "HIGH",
       "direction": "CONTRACTING",
       "lookback": "1 trading day",
       "features": {
-        "open_interest": 17543,
-        "oi_change_pct": -8.967
+        "open_interest": 14807,
+        "oi_change_pct": -15.596
       },
-      "reason": "Open interest is contracting by -8.97% versus the prior front-month observation."
+      "reason": "Open interest is contracting by -15.60% versus the prior front-month observation."
     },
     {
       "id": "liquidity_stress",
       "symbol": "NATURALGAS",
       "label": "Liquidity Stress",
-      "score": 58,
+      "score": 72,
       "severity": "MEDIUM",
-      "direction": "NORMAL",
+      "direction": "STRESS",
       "lookback": "Trailing 252 observations",
       "features": {
-        "liquidity_score": 41.5,
-        "volume_lots": 108115,
-        "open_interest": 17543
+        "liquidity_score": 28.3,
+        "volume_lots": 90038,
+        "open_interest": 14807
       },
-      "reason": "Underlying liquidity score is 41.5/100 (Stress score: 58.5/100); lower liquidity indicates weaker volume and open-interest support."
+      "reason": "Underlying liquidity score is 28.3/100 (Stress score: 71.7/100); lower liquidity indicates weaker volume and open-interest support."
     },
     {
       "id": "margin_market_divergence",
       "symbol": "NATURALGAS",
       "label": "Margin-Market Divergence",
-      "score": 84,
-      "severity": "HIGH",
+      "score": 55,
+      "severity": "MEDIUM",
       "direction": "DIVERGING",
       "lookback": "5 trading days",
       "features": {
-        "price_return_5d_pct": -9.324,
-        "margin_change_5d_pct": 2.33
+        "price_return_5d_pct": -5.896,
+        "margin_change_5d_pct": 1.32
       },
       "reason": "Price has moved materially more than initial margin over the same window."
     },
@@ -78,70 +78,70 @@
       "id": "price_momentum",
       "symbol": "NATGASMINI",
       "label": "Price Momentum",
-      "score": 100,
+      "score": 86,
       "severity": "HIGH",
       "direction": "DOWN",
       "lookback": "5 trading days",
       "features": {
-        "return_1d_pct": -1.814,
-        "return_5d_pct": -9.375
+        "return_1d_pct": 2.217,
+        "return_5d_pct": -5.949
       },
-      "reason": "NATGASMINI front-month price is down over 5 sessions with -9.38% return."
+      "reason": "NATGASMINI front-month price is down over 5 sessions with -5.95% return."
     },
     {
       "id": "volume_shock",
       "symbol": "NATGASMINI",
       "label": "Volume Normal",
-      "score": 30,
+      "score": 43,
       "severity": "LOW",
       "direction": "DOWN",
       "lookback": "20 trading days",
       "features": {
-        "volume_lots": 134999,
-        "volume_z_20d": -0.996
+        "volume_lots": 115621,
+        "volume_z_20d": -1.425
       },
-      "reason": "Latest volume is -1.00 standard deviations from its 20-day baseline."
+      "reason": "Latest volume is -1.43 standard deviations from its 20-day baseline."
     },
     {
       "id": "open_interest_shift",
       "symbol": "NATGASMINI",
       "label": "Open Interest Shift",
-      "score": 87,
+      "score": 100,
       "severity": "HIGH",
       "direction": "CONTRACTING",
       "lookback": "1 trading day",
       "features": {
-        "open_interest": 27068,
-        "oi_change_pct": -14.488
+        "open_interest": 20588,
+        "oi_change_pct": -23.94
       },
-      "reason": "Open interest is contracting by -14.49% versus the prior front-month observation."
+      "reason": "Open interest is contracting by -23.94% versus the prior front-month observation."
     },
     {
       "id": "liquidity_stress",
       "symbol": "NATGASMINI",
       "label": "Liquidity Stress",
-      "score": 64,
-      "severity": "MEDIUM",
+      "score": 75,
+      "severity": "HIGH",
       "direction": "STRESS",
       "lookback": "Trailing 252 observations",
       "features": {
-        "liquidity_score": 35.9,
-        "volume_lots": 134999,
-        "open_interest": 27068
+        "liquidity_score": 24.9,
+        "volume_lots": 115621,
+        "open_interest": 20588
       },
-      "reason": "Underlying liquidity score is 35.9/100 (Stress score: 64.1/100); lower liquidity indicates weaker volume and open-interest support."
+      "reason": "Underlying liquidity score is 24.9/100 (Stress score: 75.1/100); lower liquidity indicates weaker volume and open-interest support."
     },
     {
       "id": "margin_market_divergence",
       "symbol": "NATGASMINI",
       "label": "Margin-Market Divergence",
-      "score": 85,
-      "severity": "HIGH",
+      "score": 55,
+      "severity": "MEDIUM",
       "direction": "DIVERGING",
       "lookback": "5 trading days",
       "features": {
-        "price_return_5d_pct": -9.375,
-        "margin_change_5d_pct": 2.32
+        "price_return_5d_pct": -5.949,
+        "margin_change_5d_pct": 1.36
       },
       "reason": "Price has moved materially more than initial margin over the same window."
     }
