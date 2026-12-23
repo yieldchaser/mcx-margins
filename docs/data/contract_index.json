@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T03:29:27Z",
+  "generated_at": "2026-12-23T03:42:08Z",
   "ng": [
     {
       "expiry": "18APR2008",
@@ -394,9 +394,9 @@
     },
     {
       "expiry": "23FEB2027",
-      "obs": 84,
+      "obs": 85,
       "first_date": "2026-08-26",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/ng/23FEB2027.json",
       "market_path": "data/market/contract/ng/23FEB2027.json",
       "shared_obs": 83,
@@ -764,9 +764,9 @@
     },
     {
       "expiry": "25JAN2027",
-      "obs": 105,
+      "obs": 106,
       "first_date": "2026-07-28",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/ng/25JAN2027.json",
       "market_path": "data/market/contract/ng/25JAN2027.json",
       "shared_obs": 104,
@@ -894,9 +894,9 @@
     },
     {
       "expiry": "25MAR2027",
-      "obs": 62,
+      "obs": 63,
       "first_date": "2026-09-25",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/ng/25MAR2027.json",
       "market_path": "data/market/contract/ng/25MAR2027.json",
       "shared_obs": 61,
@@ -994,13 +994,13 @@
     },
     {
       "expiry": "25MAY2027",
-      "obs": 20,
+      "obs": 21,
       "first_date": "2026-11-25",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/ng/25MAY2027.json",
       "market_path": "data/market/contract/ng/25MAY2027.json",
       "shared_obs": 20,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "25NOV2011",
@@ -1814,9 +1814,9 @@
     },
     {
       "expiry": "27APR2027",
-      "obs": 41,
+      "obs": 42,
       "first_date": "2026-10-27",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/ng/27APR2027.json",
       "market_path": "data/market/contract/ng/27APR2027.json",
       "shared_obs": 40,
@@ -2224,13 +2224,13 @@
     },
     {
       "expiry": "28DEC2026",
-      "obs": 127,
+      "obs": 128,
       "first_date": "2026-06-26",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/ng/28DEC2026.json",
       "market_path": "data/market/contract/ng/28DEC2026.json",
       "shared_obs": 127,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "28JAN2013",
@@ -2456,9 +2456,9 @@
   "ngm": [
     {
       "expiry": "23FEB2027",
-      "obs": 84,
+      "obs": 85,
       "first_date": "2026-08-26",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/ngm/23FEB2027.json",
       "market_path": "data/market/contract/ngm/23FEB2027.json",
       "shared_obs": 83,
@@ -2546,9 +2546,9 @@
     },
     {
       "expiry": "25JAN2027",
-      "obs": 105,
+      "obs": 106,
       "first_date": "2026-07-28",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/ngm/25JAN2027.json",
       "market_path": "data/market/contract/ngm/25JAN2027.json",
       "shared_obs": 104,
@@ -2596,9 +2596,9 @@
     },
     {
       "expiry": "25MAR2027",
-      "obs": 62,
+      "obs": 63,
       "first_date": "2026-09-25",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/ngm/25MAR2027.json",
       "market_path": "data/market/contract/ngm/25MAR2027.json",
       "shared_obs": 61,
@@ -2616,13 +2616,13 @@
     },
     {
       "expiry": "25MAY2027",
-      "obs": 20,
+      "obs": 21,
       "first_date": "2026-11-25",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/ngm/25MAY2027.json",
       "market_path": "data/market/contract/ngm/25MAY2027.json",
       "shared_obs": 20,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "25NOV2024",
@@ -2806,9 +2806,9 @@
     },
     {
       "expiry": "27APR2027",
-      "obs": 41,
+      "obs": 42,
       "first_date": "2026-10-27",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/ngm/27APR2027.json",
       "market_path": "data/market/contract/ngm/27APR2027.json",
       "shared_obs": 40,
@@ -2886,13 +2886,13 @@
     },
     {
       "expiry": "28DEC2026",
-      "obs": 127,
+      "obs": 128,
       "first_date": "2026-06-26",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/ngm/28DEC2026.json",
       "market_path": "data/market/contract/ngm/28DEC2026.json",
       "shared_obs": 127,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "28JAN2025",
@@ -3048,9 +3048,9 @@
     },
     {
       "expiry": "17DEC2027",
-      "obs": 74,
+      "obs": 75,
       "first_date": "2026-09-09",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoil/17DEC2027.json",
       "market_path": "data/market/contract/crudeoil/17DEC2027.json",
       "shared_obs": 73,
@@ -3518,13 +3518,13 @@
     },
     {
       "expiry": "19APR2027",
-      "obs": 46,
+      "obs": 47,
       "first_date": "2026-10-20",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoil/19APR2027.json",
       "market_path": "data/market/contract/crudeoil/19APR2027.json",
       "shared_obs": 46,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "19AUG2010",
@@ -3788,13 +3788,13 @@
     },
     {
       "expiry": "19FEB2027",
-      "obs": 88,
+      "obs": 89,
       "first_date": "2026-08-20",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoil/19FEB2027.json",
       "market_path": "data/market/contract/crudeoil/19FEB2027.json",
       "shared_obs": 88,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "19JAN2010",
@@ -3898,9 +3898,9 @@
     },
     {
       "expiry": "19JAN2027",
-      "obs": 111,
+      "obs": 112,
       "first_date": "2026-07-20",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoil/19JAN2027.json",
       "market_path": "data/market/contract/crudeoil/19JAN2027.json",
       "shared_obs": 110,
@@ -4108,13 +4108,13 @@
     },
     {
       "expiry": "19JUN2028",
-      "obs": 2,
+      "obs": 3,
       "first_date": "2026-12-21",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoil/19JUN2028.json",
       "market_path": "data/market/contract/crudeoil/19JUN2028.json",
       "shared_obs": 2,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "19MAR2010",
@@ -4238,9 +4238,9 @@
     },
     {
       "expiry": "19MAR2027",
-      "obs": 74,
+      "obs": 75,
       "first_date": "2026-09-09",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoil/19MAR2027.json",
       "market_path": "data/market/contract/crudeoil/19MAR2027.json",
       "shared_obs": 73,
@@ -4338,13 +4338,13 @@
     },
     {
       "expiry": "19MAY2027",
-      "obs": 23,
+      "obs": 24,
       "first_date": "2026-11-20",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoil/19MAY2027.json",
       "market_path": "data/market/contract/crudeoil/19MAY2027.json",
       "shared_obs": 23,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "19NOV2013",
@@ -4788,9 +4788,9 @@
     },
     {
       "expiry": "20MAR2028",
-      "obs": 66,
+      "obs": 67,
       "first_date": "2026-09-21",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoil/20MAR2028.json",
       "market_path": "data/market/contract/crudeoil/20MAR2028.json",
       "shared_obs": 65,
@@ -4878,9 +4878,9 @@
     },
     {
       "expiry": "20SEP2027",
-      "obs": 74,
+      "obs": 75,
       "first_date": "2026-09-09",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoil/20SEP2027.json",
       "market_path": "data/market/contract/crudeoil/20SEP2027.json",
       "shared_obs": 73,
@@ -4988,9 +4988,9 @@
     },
     {
       "expiry": "21JUN2027",
-      "obs": 74,
+      "obs": 75,
       "first_date": "2026-09-09",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoil/21JUN2027.json",
       "market_path": "data/market/contract/crudeoil/21JUN2027.json",
       "shared_obs": 73,
@@ -5160,9 +5160,9 @@
     },
     {
       "expiry": "17DEC2027",
-      "obs": 74,
+      "obs": 75,
       "first_date": "2026-09-09",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoilm/17DEC2027.json",
       "market_path": "data/market/contract/crudeoilm/17DEC2027.json",
       "shared_obs": 73,
@@ -5440,13 +5440,13 @@
     },
     {
       "expiry": "19APR2027",
-      "obs": 46,
+      "obs": 47,
       "first_date": "2026-10-20",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoilm/19APR2027.json",
       "market_path": "data/market/contract/crudeoilm/19APR2027.json",
       "shared_obs": 46,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "19AUG2015",
@@ -5570,13 +5570,13 @@
     },
     {
       "expiry": "19FEB2027",
-      "obs": 88,
+      "obs": 89,
       "first_date": "2026-08-20",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoilm/19FEB2027.json",
       "market_path": "data/market/contract/crudeoilm/19FEB2027.json",
       "shared_obs": 88,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "19JAN2016",
@@ -5620,9 +5620,9 @@
     },
     {
       "expiry": "19JAN2027",
-      "obs": 111,
+      "obs": 112,
       "first_date": "2026-07-20",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoilm/19JAN2027.json",
       "market_path": "data/market/contract/crudeoilm/19JAN2027.json",
       "shared_obs": 110,
@@ -5730,13 +5730,13 @@
     },
     {
       "expiry": "19JUN2028",
-      "obs": 2,
+      "obs": 3,
       "first_date": "2026-12-21",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoilm/19JUN2028.json",
       "market_path": "data/market/contract/crudeoilm/19JUN2028.json",
       "shared_obs": 2,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "19MAR2015",
@@ -5800,9 +5800,9 @@
     },
     {
       "expiry": "19MAR2027",
-      "obs": 74,
+      "obs": 75,
       "first_date": "2026-09-09",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoilm/19MAR2027.json",
       "market_path": "data/market/contract/crudeoilm/19MAR2027.json",
       "shared_obs": 73,
@@ -5850,13 +5850,13 @@
     },
     {
       "expiry": "19MAY2027",
-      "obs": 23,
+      "obs": 24,
       "first_date": "2026-11-20",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoilm/19MAY2027.json",
       "market_path": "data/market/contract/crudeoilm/19MAY2027.json",
       "shared_obs": 23,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "19NOV2015",
@@ -6100,9 +6100,9 @@
     },
     {
       "expiry": "20MAR2028",
-      "obs": 66,
+      "obs": 67,
       "first_date": "2026-09-21",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoilm/20MAR2028.json",
       "market_path": "data/market/contract/crudeoilm/20MAR2028.json",
       "shared_obs": 65,
@@ -6140,9 +6140,9 @@
     },
     {
       "expiry": "20SEP2027",
-      "obs": 74,
+      "obs": 75,
       "first_date": "2026-09-09",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoilm/20SEP2027.json",
       "market_path": "data/market/contract/crudeoilm/20SEP2027.json",
       "shared_obs": 73,
@@ -6190,9 +6190,9 @@
     },
     {
       "expiry": "21JUN2027",
-      "obs": 74,
+      "obs": 75,
       "first_date": "2026-09-09",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/crudeoilm/21JUN2027.json",
       "market_path": "data/market/contract/crudeoilm/21JUN2027.json",
       "shared_obs": 73,
@@ -6302,13 +6302,13 @@
     },
     {
       "expiry": "03DEC2027",
-      "obs": 5,
+      "obs": 6,
       "first_date": "2026-12-16",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/gold/03DEC2027.json",
       "market_path": "data/market/contract/gold/03DEC2027.json",
       "shared_obs": 5,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "03FEB2017",
@@ -6492,9 +6492,9 @@
     },
     {
       "expiry": "04JUN2027",
-      "obs": 136,
+      "obs": 137,
       "first_date": "2026-06-15",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/gold/04JUN2027.json",
       "market_path": "data/market/contract/gold/04JUN2027.json",
       "shared_obs": 135,
@@ -6652,9 +6652,9 @@
     },
     {
       "expiry": "05APR2027",
-      "obs": 179,
+      "obs": 180,
       "first_date": "2026-04-15",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/gold/05APR2027.json",
       "market_path": "data/market/contract/gold/05APR2027.json",
       "shared_obs": 178,
@@ -6792,13 +6792,13 @@
     },
     {
       "expiry": "05AUG2027",
-      "obs": 91,
+      "obs": 92,
       "first_date": "2026-08-17",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/gold/05AUG2027.json",
       "market_path": "data/market/contract/gold/05AUG2027.json",
       "shared_obs": 91,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "05DEC2011",
@@ -7052,9 +7052,9 @@
     },
     {
       "expiry": "05FEB2027",
-      "obs": 221,
+      "obs": 222,
       "first_date": "2026-02-13",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/gold/05FEB2027.json",
       "market_path": "data/market/contract/gold/05FEB2027.json",
       "shared_obs": 220,
@@ -7322,13 +7322,13 @@
     },
     {
       "expiry": "05OCT2027",
-      "obs": 48,
+      "obs": 49,
       "first_date": "2026-10-16",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/gold/05OCT2027.json",
       "market_path": "data/market/contract/gold/05OCT2027.json",
       "shared_obs": 48,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     }
   ],
   "goldm": [
@@ -7774,13 +7774,13 @@
     },
     {
       "expiry": "04JUN2027",
-      "obs": 12,
+      "obs": 13,
       "first_date": "2026-12-07",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldm/04JUN2027.json",
       "market_path": "data/market/contract/goldm/04JUN2027.json",
       "shared_obs": 12,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "04MAR2016",
@@ -8034,9 +8034,9 @@
     },
     {
       "expiry": "05APR2027",
-      "obs": 57,
+      "obs": 58,
       "first_date": "2026-10-05",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldm/05APR2027.json",
       "market_path": "data/market/contract/goldm/05APR2027.json",
       "shared_obs": 56,
@@ -8424,9 +8424,9 @@
     },
     {
       "expiry": "05FEB2027",
-      "obs": 99,
+      "obs": 100,
       "first_date": "2026-08-05",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldm/05FEB2027.json",
       "market_path": "data/market/contract/goldm/05FEB2027.json",
       "shared_obs": 98,
@@ -8564,9 +8564,9 @@
     },
     {
       "expiry": "05JAN2027",
-      "obs": 122,
+      "obs": 123,
       "first_date": "2026-07-03",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldm/05JAN2027.json",
       "market_path": "data/market/contract/goldm/05JAN2027.json",
       "shared_obs": 121,
@@ -8944,9 +8944,9 @@
     },
     {
       "expiry": "05MAR2027",
-      "obs": 77,
+      "obs": 78,
       "first_date": "2026-09-04",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldm/05MAR2027.json",
       "market_path": "data/market/contract/goldm/05MAR2027.json",
       "shared_obs": 76,
@@ -9084,9 +9084,9 @@
     },
     {
       "expiry": "05MAY2027",
-      "obs": 34,
+      "obs": 35,
       "first_date": "2026-11-05",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldm/05MAY2027.json",
       "market_path": "data/market/contract/goldm/05MAY2027.json",
       "shared_obs": 33,
@@ -9436,9 +9436,9 @@
   "goldten": [
     {
       "expiry": "26FEB2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldten/26FEB2027.json",
       "market_path": "data/market/contract/goldten/26FEB2027.json",
       "shared_obs": 80,
@@ -9476,9 +9476,9 @@
     },
     {
       "expiry": "29JAN2027",
-      "obs": 102,
+      "obs": 103,
       "first_date": "2026-07-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldten/29JAN2027.json",
       "market_path": "data/market/contract/goldten/29JAN2027.json",
       "shared_obs": 101,
@@ -9516,9 +9516,9 @@
     },
     {
       "expiry": "30APR2027",
-      "obs": 38,
+      "obs": 39,
       "first_date": "2026-10-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldten/30APR2027.json",
       "market_path": "data/market/contract/goldten/30APR2027.json",
       "shared_obs": 37,
@@ -9626,9 +9626,9 @@
     },
     {
       "expiry": "31DEC2026",
-      "obs": 125,
+      "obs": 126,
       "first_date": "2026-06-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldten/31DEC2026.json",
       "market_path": "data/market/contract/goldten/31DEC2026.json",
       "shared_obs": 124,
@@ -9666,9 +9666,9 @@
     },
     {
       "expiry": "31MAR2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldten/31MAR2027.json",
       "market_path": "data/market/contract/goldten/31MAR2027.json",
       "shared_obs": 58,
@@ -9676,13 +9676,13 @@
     },
     {
       "expiry": "31MAY2027",
-      "obs": 16,
+      "obs": 17,
       "first_date": "2026-12-01",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldten/31MAY2027.json",
       "market_path": "data/market/contract/goldten/31MAY2027.json",
       "shared_obs": 16,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "31OCT2025",
@@ -9708,9 +9708,9 @@
     },
     {
       "expiry": "26FEB2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldpetal/26FEB2027.json",
       "market_path": "data/market/contract/goldpetal/26FEB2027.json",
       "shared_obs": 80,
@@ -10048,9 +10048,9 @@
     },
     {
       "expiry": "29JAN2027",
-      "obs": 102,
+      "obs": 103,
       "first_date": "2026-07-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldpetal/29JAN2027.json",
       "market_path": "data/market/contract/goldpetal/29JAN2027.json",
       "shared_obs": 101,
@@ -10308,9 +10308,9 @@
     },
     {
       "expiry": "30APR2027",
-      "obs": 38,
+      "obs": 39,
       "first_date": "2026-10-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldpetal/30APR2027.json",
       "market_path": "data/market/contract/goldpetal/30APR2027.json",
       "shared_obs": 37,
@@ -11038,9 +11038,9 @@
     },
     {
       "expiry": "31DEC2026",
-      "obs": 125,
+      "obs": 126,
       "first_date": "2026-06-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldpetal/31DEC2026.json",
       "market_path": "data/market/contract/goldpetal/31DEC2026.json",
       "shared_obs": 124,
@@ -11388,9 +11388,9 @@
     },
     {
       "expiry": "31MAR2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldpetal/31MAR2027.json",
       "market_path": "data/market/contract/goldpetal/31MAR2027.json",
       "shared_obs": 58,
@@ -11508,13 +11508,13 @@
     },
     {
       "expiry": "31MAY2027",
-      "obs": 16,
+      "obs": 17,
       "first_date": "2026-12-01",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/goldpetal/31MAY2027.json",
       "market_path": "data/market/contract/goldpetal/31MAY2027.json",
       "shared_obs": 16,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "31OCT2011",
@@ -11640,13 +11640,13 @@
     },
     {
       "expiry": "03DEC2027",
-      "obs": 5,
+      "obs": 6,
       "first_date": "2026-12-16",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silver/03DEC2027.json",
       "market_path": "data/market/contract/silver/03DEC2027.json",
       "shared_obs": 5,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "03JUL2015",
@@ -11730,9 +11730,9 @@
     },
     {
       "expiry": "03SEP2027",
-      "obs": 70,
+      "obs": 71,
       "first_date": "2026-09-15",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silver/03SEP2027.json",
       "market_path": "data/market/contract/silver/03SEP2027.json",
       "shared_obs": 69,
@@ -12120,13 +12120,13 @@
     },
     {
       "expiry": "05JUL2027",
-      "obs": 113,
+      "obs": 114,
       "first_date": "2026-07-16",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silver/05JUL2027.json",
       "market_path": "data/market/contract/silver/05JUL2027.json",
       "shared_obs": 113,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "05MAR2010",
@@ -12260,9 +12260,9 @@
     },
     {
       "expiry": "05MAR2027",
-      "obs": 201,
+      "obs": 202,
       "first_date": "2026-03-13",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silver/05MAR2027.json",
       "market_path": "data/market/contract/silver/05MAR2027.json",
       "shared_obs": 200,
@@ -12400,9 +12400,9 @@
     },
     {
       "expiry": "05MAY2027",
-      "obs": 157,
+      "obs": 158,
       "first_date": "2026-05-15",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silver/05MAY2027.json",
       "market_path": "data/market/contract/silver/05MAY2027.json",
       "shared_obs": 156,
@@ -12542,9 +12542,9 @@
     },
     {
       "expiry": "26FEB2027",
-      "obs": 201,
+      "obs": 202,
       "first_date": "2026-03-13",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silverm/26FEB2027.json",
       "market_path": "data/market/contract/silverm/26FEB2027.json",
       "shared_obs": 200,
@@ -12972,9 +12972,9 @@
     },
     {
       "expiry": "30APR2027",
-      "obs": 157,
+      "obs": 158,
       "first_date": "2026-05-15",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silverm/30APR2027.json",
       "market_path": "data/market/contract/silverm/30APR2027.json",
       "shared_obs": 156,
@@ -13132,13 +13132,13 @@
     },
     {
       "expiry": "30JUN2027",
-      "obs": 113,
+      "obs": 114,
       "first_date": "2026-07-16",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silverm/30JUN2027.json",
       "market_path": "data/market/contract/silverm/30JUN2027.json",
       "shared_obs": 113,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "30NOV2010",
@@ -13272,13 +13272,13 @@
     },
     {
       "expiry": "30NOV2027",
-      "obs": 48,
+      "obs": 49,
       "first_date": "2026-10-16",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silverm/30NOV2027.json",
       "market_path": "data/market/contract/silverm/30NOV2027.json",
       "shared_obs": 48,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "31AUG2010",
@@ -13412,9 +13412,9 @@
     },
     {
       "expiry": "31AUG2027",
-      "obs": 70,
+      "obs": 71,
       "first_date": "2026-09-15",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silverm/31AUG2027.json",
       "market_path": "data/market/contract/silverm/31AUG2027.json",
       "shared_obs": 69,
@@ -13444,9 +13444,9 @@
     },
     {
       "expiry": "26FEB2027",
-      "obs": 147,
+      "obs": 148,
       "first_date": "2026-05-29",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silvermic/26FEB2027.json",
       "market_path": "data/market/contract/silvermic/26FEB2027.json",
       "shared_obs": 146,
@@ -13864,9 +13864,9 @@
     },
     {
       "expiry": "30APR2027",
-      "obs": 102,
+      "obs": 103,
       "first_date": "2026-07-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silvermic/30APR2027.json",
       "market_path": "data/market/contract/silvermic/30APR2027.json",
       "shared_obs": 101,
@@ -14014,9 +14014,9 @@
     },
     {
       "expiry": "30JUN2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silvermic/30JUN2027.json",
       "market_path": "data/market/contract/silvermic/30JUN2027.json",
       "shared_obs": 58,
@@ -14264,13 +14264,13 @@
     },
     {
       "expiry": "31AUG2027",
-      "obs": 16,
+      "obs": 17,
       "first_date": "2026-12-01",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/silvermic/31AUG2027.json",
       "market_path": "data/market/contract/silvermic/31AUG2027.json",
       "shared_obs": 16,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     }
   ],
   "copper": [
@@ -14296,9 +14296,9 @@
     },
     {
       "expiry": "26FEB2027",
-      "obs": 38,
+      "obs": 39,
       "first_date": "2026-10-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/copper/26FEB2027.json",
       "market_path": "data/market/contract/copper/26FEB2027.json",
       "shared_obs": 37,
@@ -14616,9 +14616,9 @@
     },
     {
       "expiry": "29JAN2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/copper/29JAN2027.json",
       "market_path": "data/market/contract/copper/29JAN2027.json",
       "shared_obs": 58,
@@ -15046,9 +15046,9 @@
     },
     {
       "expiry": "30JUN2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/copper/30JUN2027.json",
       "market_path": "data/market/contract/copper/30JUN2027.json",
       "shared_obs": 80,
@@ -15266,9 +15266,9 @@
     },
     {
       "expiry": "30SEP2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/copper/30SEP2027.json",
       "market_path": "data/market/contract/copper/30SEP2027.json",
       "shared_obs": 58,
@@ -15426,9 +15426,9 @@
     },
     {
       "expiry": "31DEC2026",
-      "obs": 102,
+      "obs": 103,
       "first_date": "2026-07-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/copper/31DEC2026.json",
       "market_path": "data/market/contract/copper/31DEC2026.json",
       "shared_obs": 101,
@@ -15606,9 +15606,9 @@
     },
     {
       "expiry": "31MAR2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/copper/31MAR2027.json",
       "market_path": "data/market/contract/copper/31MAR2027.json",
       "shared_obs": 80,
@@ -15728,9 +15728,9 @@
     },
     {
       "expiry": "26FEB2027",
-      "obs": 38,
+      "obs": 39,
       "first_date": "2026-10-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/aluminium/26FEB2027.json",
       "market_path": "data/market/contract/aluminium/26FEB2027.json",
       "shared_obs": 37,
@@ -16108,9 +16108,9 @@
     },
     {
       "expiry": "29JAN2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/aluminium/29JAN2027.json",
       "market_path": "data/market/contract/aluminium/29JAN2027.json",
       "shared_obs": 58,
@@ -16628,9 +16628,9 @@
     },
     {
       "expiry": "30JUN2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/aluminium/30JUN2027.json",
       "market_path": "data/market/contract/aluminium/30JUN2027.json",
       "shared_obs": 80,
@@ -16948,9 +16948,9 @@
     },
     {
       "expiry": "30SEP2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/aluminium/30SEP2027.json",
       "market_path": "data/market/contract/aluminium/30SEP2027.json",
       "shared_obs": 58,
@@ -17168,9 +17168,9 @@
     },
     {
       "expiry": "31DEC2026",
-      "obs": 102,
+      "obs": 103,
       "first_date": "2026-07-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/aluminium/31DEC2026.json",
       "market_path": "data/market/contract/aluminium/31DEC2026.json",
       "shared_obs": 101,
@@ -17518,9 +17518,9 @@
     },
     {
       "expiry": "31MAR2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/aluminium/31MAR2027.json",
       "market_path": "data/market/contract/aluminium/31MAR2027.json",
       "shared_obs": 80,
@@ -17760,9 +17760,9 @@
   "alumini": [
     {
       "expiry": "26FEB2027",
-      "obs": 38,
+      "obs": 39,
       "first_date": "2026-10-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/alumini/26FEB2027.json",
       "market_path": "data/market/contract/alumini/26FEB2027.json",
       "shared_obs": 37,
@@ -18070,9 +18070,9 @@
     },
     {
       "expiry": "29JAN2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/alumini/29JAN2027.json",
       "market_path": "data/market/contract/alumini/29JAN2027.json",
       "shared_obs": 58,
@@ -18460,9 +18460,9 @@
     },
     {
       "expiry": "30JUN2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/alumini/30JUN2027.json",
       "market_path": "data/market/contract/alumini/30JUN2027.json",
       "shared_obs": 80,
@@ -18700,9 +18700,9 @@
     },
     {
       "expiry": "30SEP2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/alumini/30SEP2027.json",
       "market_path": "data/market/contract/alumini/30SEP2027.json",
       "shared_obs": 58,
@@ -18860,9 +18860,9 @@
     },
     {
       "expiry": "31DEC2026",
-      "obs": 102,
+      "obs": 103,
       "first_date": "2026-07-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/alumini/31DEC2026.json",
       "market_path": "data/market/contract/alumini/31DEC2026.json",
       "shared_obs": 101,
@@ -19160,9 +19160,9 @@
     },
     {
       "expiry": "31MAR2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/alumini/31MAR2027.json",
       "market_path": "data/market/contract/alumini/31MAR2027.json",
       "shared_obs": 80,
@@ -19392,9 +19392,9 @@
     },
     {
       "expiry": "26FEB2027",
-      "obs": 38,
+      "obs": 39,
       "first_date": "2026-10-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/zinc/26FEB2027.json",
       "market_path": "data/market/contract/zinc/26FEB2027.json",
       "shared_obs": 37,
@@ -19772,9 +19772,9 @@
     },
     {
       "expiry": "29JAN2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/zinc/29JAN2027.json",
       "market_path": "data/market/contract/zinc/29JAN2027.json",
       "shared_obs": 58,
@@ -20292,9 +20292,9 @@
     },
     {
       "expiry": "30JUN2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/zinc/30JUN2027.json",
       "market_path": "data/market/contract/zinc/30JUN2027.json",
       "shared_obs": 80,
@@ -20612,9 +20612,9 @@
     },
     {
       "expiry": "30SEP2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/zinc/30SEP2027.json",
       "market_path": "data/market/contract/zinc/30SEP2027.json",
       "shared_obs": 58,
@@ -20832,9 +20832,9 @@
     },
     {
       "expiry": "31DEC2026",
-      "obs": 102,
+      "obs": 103,
       "first_date": "2026-07-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/zinc/31DEC2026.json",
       "market_path": "data/market/contract/zinc/31DEC2026.json",
       "shared_obs": 101,
@@ -21182,9 +21182,9 @@
     },
     {
       "expiry": "31MAR2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/zinc/31MAR2027.json",
       "market_path": "data/market/contract/zinc/31MAR2027.json",
       "shared_obs": 80,
@@ -21424,9 +21424,9 @@
   "zincmini": [
     {
       "expiry": "26FEB2027",
-      "obs": 38,
+      "obs": 39,
       "first_date": "2026-10-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/zincmini/26FEB2027.json",
       "market_path": "data/market/contract/zincmini/26FEB2027.json",
       "shared_obs": 37,
@@ -21744,9 +21744,9 @@
     },
     {
       "expiry": "29JAN2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/zincmini/29JAN2027.json",
       "market_path": "data/market/contract/zincmini/29JAN2027.json",
       "shared_obs": 58,
@@ -22164,9 +22164,9 @@
     },
     {
       "expiry": "30JUN2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/zincmini/30JUN2027.json",
       "market_path": "data/market/contract/zincmini/30JUN2027.json",
       "shared_obs": 80,
@@ -22424,9 +22424,9 @@
     },
     {
       "expiry": "30SEP2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/zincmini/30SEP2027.json",
       "market_path": "data/market/contract/zincmini/30SEP2027.json",
       "shared_obs": 58,
@@ -22604,9 +22604,9 @@
     },
     {
       "expiry": "31DEC2026",
-      "obs": 102,
+      "obs": 103,
       "first_date": "2026-07-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/zincmini/31DEC2026.json",
       "market_path": "data/market/contract/zincmini/31DEC2026.json",
       "shared_obs": 101,
@@ -22914,9 +22914,9 @@
     },
     {
       "expiry": "31MAR2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/zincmini/31MAR2027.json",
       "market_path": "data/market/contract/zincmini/31MAR2027.json",
       "shared_obs": 80,
@@ -23146,9 +23146,9 @@
     },
     {
       "expiry": "26FEB2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/lead/26FEB2027.json",
       "market_path": "data/market/contract/lead/26FEB2027.json",
       "shared_obs": 58,
@@ -23526,9 +23526,9 @@
     },
     {
       "expiry": "29JAN2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/lead/29JAN2027.json",
       "market_path": "data/market/contract/lead/29JAN2027.json",
       "shared_obs": 80,
@@ -23806,13 +23806,13 @@
     },
     {
       "expiry": "30APR2027",
-      "obs": 16,
+      "obs": 17,
       "first_date": "2026-12-01",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/lead/30APR2027.json",
       "market_path": "data/market/contract/lead/30APR2027.json",
       "shared_obs": 16,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "30AUG2011",
@@ -24576,9 +24576,9 @@
     },
     {
       "expiry": "31DEC2026",
-      "obs": 102,
+      "obs": 103,
       "first_date": "2026-07-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/lead/31DEC2026.json",
       "market_path": "data/market/contract/lead/31DEC2026.json",
       "shared_obs": 101,
@@ -24926,9 +24926,9 @@
     },
     {
       "expiry": "31MAR2027",
-      "obs": 38,
+      "obs": 39,
       "first_date": "2026-10-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/lead/31MAR2027.json",
       "market_path": "data/market/contract/lead/31MAR2027.json",
       "shared_obs": 37,
@@ -25168,9 +25168,9 @@
   "leadmini": [
     {
       "expiry": "26FEB2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/leadmini/26FEB2027.json",
       "market_path": "data/market/contract/leadmini/26FEB2027.json",
       "shared_obs": 58,
@@ -25488,9 +25488,9 @@
     },
     {
       "expiry": "29JAN2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/leadmini/29JAN2027.json",
       "market_path": "data/market/contract/leadmini/29JAN2027.json",
       "shared_obs": 80,
@@ -25728,13 +25728,13 @@
     },
     {
       "expiry": "30APR2027",
-      "obs": 16,
+      "obs": 17,
       "first_date": "2026-12-01",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/leadmini/30APR2027.json",
       "market_path": "data/market/contract/leadmini/30APR2027.json",
       "shared_obs": 16,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "30AUG2011",
@@ -26338,9 +26338,9 @@
     },
     {
       "expiry": "31DEC2026",
-      "obs": 102,
+      "obs": 103,
       "first_date": "2026-07-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/leadmini/31DEC2026.json",
       "market_path": "data/market/contract/leadmini/31DEC2026.json",
       "shared_obs": 101,
@@ -26648,9 +26648,9 @@
     },
     {
       "expiry": "31MAR2027",
-      "obs": 38,
+      "obs": 39,
       "first_date": "2026-10-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/leadmini/31MAR2027.json",
       "market_path": "data/market/contract/leadmini/31MAR2027.json",
       "shared_obs": 37,
@@ -28260,9 +28260,9 @@
     },
     {
       "expiry": "26FEB2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/cardamom/26FEB2027.json",
       "market_path": "data/market/contract/cardamom/26FEB2027.json",
       "shared_obs": 58,
@@ -28300,9 +28300,9 @@
     },
     {
       "expiry": "29JAN2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/cardamom/29JAN2027.json",
       "market_path": "data/market/contract/cardamom/29JAN2027.json",
       "shared_obs": 80,
@@ -28330,13 +28330,13 @@
     },
     {
       "expiry": "30APR2027",
-      "obs": 16,
+      "obs": 17,
       "first_date": "2026-12-01",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/cardamom/30APR2027.json",
       "market_path": "data/market/contract/cardamom/30APR2027.json",
       "shared_obs": 16,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "30JAN2026",
@@ -28420,9 +28420,9 @@
     },
     {
       "expiry": "31DEC2026",
-      "obs": 102,
+      "obs": 103,
       "first_date": "2026-07-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/cardamom/31DEC2026.json",
       "market_path": "data/market/contract/cardamom/31DEC2026.json",
       "shared_obs": 101,
@@ -28450,9 +28450,9 @@
     },
     {
       "expiry": "31MAR2027",
-      "obs": 38,
+      "obs": 39,
       "first_date": "2026-10-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/cardamom/31MAR2027.json",
       "market_path": "data/market/contract/cardamom/31MAR2027.json",
       "shared_obs": 37,
@@ -28492,9 +28492,9 @@
     },
     {
       "expiry": "26FEB2027",
-      "obs": 81,
+      "obs": 82,
       "first_date": "2026-08-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/menthaoil/26FEB2027.json",
       "market_path": "data/market/contract/menthaoil/26FEB2027.json",
       "shared_obs": 80,
@@ -28842,9 +28842,9 @@
     },
     {
       "expiry": "29JAN2027",
-      "obs": 102,
+      "obs": 103,
       "first_date": "2026-07-31",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/menthaoil/29JAN2027.json",
       "market_path": "data/market/contract/menthaoil/29JAN2027.json",
       "shared_obs": 101,
@@ -29122,9 +29122,9 @@
     },
     {
       "expiry": "30APR2027",
-      "obs": 38,
+      "obs": 39,
       "first_date": "2026-10-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/menthaoil/30APR2027.json",
       "market_path": "data/market/contract/menthaoil/30APR2027.json",
       "shared_obs": 37,
@@ -29912,9 +29912,9 @@
     },
     {
       "expiry": "31DEC2026",
-      "obs": 125,
+      "obs": 126,
       "first_date": "2026-06-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/menthaoil/31DEC2026.json",
       "market_path": "data/market/contract/menthaoil/31DEC2026.json",
       "shared_obs": 124,
@@ -30302,9 +30302,9 @@
     },
     {
       "expiry": "31MAR2027",
-      "obs": 59,
+      "obs": 60,
       "first_date": "2026-09-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/menthaoil/31MAR2027.json",
       "market_path": "data/market/contract/menthaoil/31MAR2027.json",
       "shared_obs": 58,
@@ -30442,13 +30442,13 @@
     },
     {
       "expiry": "31MAY2027",
-      "obs": 16,
+      "obs": 17,
       "first_date": "2026-12-01",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/menthaoil/31MAY2027.json",
       "market_path": "data/market/contract/menthaoil/31MAY2027.json",
       "shared_obs": 16,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "31OCT2011",
@@ -30564,9 +30564,9 @@
   "sunoil": [
     {
       "expiry": "26FEB2027",
-      "obs": 38,
+      "obs": 39,
       "first_date": "2026-10-30",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/sunoil/26FEB2027.json",
       "market_path": "data/market/contract/sunoil/26FEB2027.json",
       "shared_obs": 37,
@@ -30574,13 +30574,13 @@
     },
     {
       "expiry": "29JAN2027",
-      "obs": 52,
+      "obs": 53,
       "first_date": "2026-10-12",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/sunoil/29JAN2027.json",
       "market_path": "data/market/contract/sunoil/29JAN2027.json",
       "shared_obs": 52,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "30NOV2026",
@@ -30594,23 +30594,23 @@
     },
     {
       "expiry": "31DEC2026",
-      "obs": 52,
+      "obs": 53,
       "first_date": "2026-10-12",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/sunoil/31DEC2026.json",
       "market_path": "data/market/contract/sunoil/31DEC2026.json",
       "shared_obs": 52,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     },
     {
       "expiry": "31MAR2027",
-      "obs": 16,
+      "obs": 17,
       "first_date": "2026-12-01",
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "margin_path": "data/contract/sunoil/31MAR2027.json",
       "market_path": "data/market/contract/sunoil/31MAR2027.json",
       "shared_obs": 16,
-      "alignment_status": "aligned"
+      "alignment_status": "partial"
     }
   ],
   "commodities": {
