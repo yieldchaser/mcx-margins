@@ -2,31 +2,31 @@
   "schema_version": "1.0.0",
   "source": "market_futures",
   "status": "warn",
-  "generated_at": "2026-12-24T18:16:33Z",
-  "latest_date": "2026-12-23",
+  "generated_at": "2026-12-24T23:16:26Z",
+  "latest_date": "2026-12-24",
   "date_range": {
     "from": "2007-01-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
   },
   "freshness": {
     "label": "LIVE",
-    "age_days": 1
+    "age_days": 0
   },
-  "row_count": 22682,
+  "row_count": 22694,
   "symbols": {
     "NATURALGAS": {
-      "rows": 17569,
-      "dates": 5118,
+      "rows": 17575,
+      "dates": 5119,
       "expiries": 245,
       "first_date": "2007-01-01",
-      "latest_date": "2026-12-23"
+      "latest_date": "2026-12-24"
     },
     "NATGASMINI": {
-      "rows": 5113,
-      "dates": 971,
+      "rows": 5119,
+      "dates": 972,
       "expiries": 50,
       "first_date": "2023-03-14",
-      "latest_date": "2026-12-23"
+      "latest_date": "2026-12-24"
     }
   },
   "validation": {
@@ -54,7 +54,7 @@
         "name": "stale_source",
         "status": "ok",
         "message": "Market data freshness: LIVE.",
-        "count": 1
+        "count": 0
       },
       {
         "name": "weekday_gaps_naturalgas",
