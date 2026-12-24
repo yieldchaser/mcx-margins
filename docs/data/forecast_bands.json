@@ -1,39 +1,39 @@
 {
-  "rolling_sigma": 1.0409,
+  "rolling_sigma": 1.0458,
   "window_days": 30,
   "sigma_by_dte_bucket": {
-    "0-30": 1.2142,
+    "0-30": 1.2127,
     "31-90": 4.0305,
-    "91+": 1.0409
+    "91+": 1.0458
   },
   "bands": [
     {
       "expiry": "28DEC2026",
-      "dte": 5,
-      "current": 21.51,
-      "predicted": 21.036,
-      "sigma_1": 1.2142,
-      "sigma_2": 2.4285,
-      "upper_1": 22.25,
-      "lower_1": 19.822,
-      "upper_2": 23.464,
-      "lower_2": 18.608
+      "dte": 4,
+      "current": 20.97,
+      "predicted": 20.482,
+      "sigma_1": 1.2127,
+      "sigma_2": 2.4253,
+      "upper_1": 21.695,
+      "lower_1": 19.269,
+      "upper_2": 22.907,
+      "lower_2": 18.057
     },
     {
       "expiry": "25JAN2027",
-      "dte": 33,
-      "current": 16.56,
-      "predicted": 15.912,
+      "dte": 32,
+      "current": 16.07,
+      "predicted": 15.407,
       "sigma_1": 4.0305,
       "sigma_2": 8.061,
-      "upper_1": 19.942,
+      "upper_1": 19.437,
       "lower_1": 13.0,
-      "upper_2": 23.973,
+      "upper_2": 23.468,
       "lower_2": 13.0
     },
     {
       "expiry": "23FEB2027",
-      "dte": 62,
+      "dte": 61,
       "current": 13.0,
       "predicted": 13.0,
       "sigma_1": 4.0305,
@@ -45,39 +45,39 @@
     },
     {
       "expiry": "25MAR2027",
-      "dte": 92,
+      "dte": 91,
       "current": 13.0,
       "predicted": 13.0,
-      "sigma_1": 1.0409,
-      "sigma_2": 2.0819,
-      "upper_1": 14.041,
+      "sigma_1": 1.0458,
+      "sigma_2": 2.0916,
+      "upper_1": 14.046,
       "lower_1": 13.0,
-      "upper_2": 15.082,
+      "upper_2": 15.092,
       "lower_2": 13.0
     },
     {
       "expiry": "27APR2027",
-      "dte": 125,
+      "dte": 124,
       "current": 13.0,
       "predicted": 13.0,
-      "sigma_1": 1.0409,
-      "sigma_2": 2.0819,
-      "upper_1": 14.041,
+      "sigma_1": 1.0458,
+      "sigma_2": 2.0916,
+      "upper_1": 14.046,
       "lower_1": 13.0,
-      "upper_2": 15.082,
+      "upper_2": 15.092,
       "lower_2": 13.0
     },
     {
       "expiry": "25MAY2027",
-      "dte": 153,
-      "current": 13.0,
-      "predicted": 17.034,
-      "sigma_1": 1.0409,
-      "sigma_2": 2.0819,
-      "upper_1": 18.075,
-      "lower_1": 15.993,
-      "upper_2": 19.116,
-      "lower_2": 14.952
+      "dte": 152,
+      "current": 18.39,
+      "predicted": 21.665,
+      "sigma_1": 1.0458,
+      "sigma_2": 2.0916,
+      "upper_1": 22.711,
+      "lower_1": 20.619,
+      "upper_2": 23.757,
+      "lower_2": 19.573
     }
   ]
 }
