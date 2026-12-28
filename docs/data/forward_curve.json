@@ -1,115 +1,115 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "NATURALGAS": [
     {
       "expiry": "28DEC2026",
-      "dte": 4,
-      "initial_margin_pct": 20.97,
-      "tender_margin_pct": 20.0,
-      "total_margin_pct": 40.97,
-      "daily_volatility": 0.03265,
-      "annualized_volatility": 0.516242
+      "dte": 0,
+      "initial_margin_pct": 20.62,
+      "tender_margin_pct": 25.0,
+      "total_margin_pct": 45.62,
+      "daily_volatility": 0.03214,
+      "annualized_volatility": 0.508178
     },
     {
       "expiry": "25JAN2027",
-      "dte": 32,
-      "initial_margin_pct": 16.07,
+      "dte": 28,
+      "initial_margin_pct": 15.72,
       "tender_margin_pct": 0.0,
-      "total_margin_pct": 16.07,
-      "daily_volatility": 0.025357,
-      "annualized_volatility": 0.400929
+      "total_margin_pct": 15.72,
+      "daily_volatility": 0.024819,
+      "annualized_volatility": 0.392423
     },
     {
       "expiry": "23FEB2027",
-      "dte": 61,
+      "dte": 57,
       "initial_margin_pct": 13.0,
       "tender_margin_pct": 0.0,
       "total_margin_pct": 13.0,
-      "daily_volatility": 0.017861,
-      "annualized_volatility": 0.282407
+      "daily_volatility": 0.017464,
+      "annualized_volatility": 0.27613
     },
     {
       "expiry": "25MAR2027",
-      "dte": 91,
+      "dte": 87,
       "initial_margin_pct": 13.0,
       "tender_margin_pct": 0.0,
       "total_margin_pct": 13.0,
-      "daily_volatility": 0.017321,
-      "annualized_volatility": 0.273869
+      "daily_volatility": 0.016941,
+      "annualized_volatility": 0.267861
     },
     {
       "expiry": "27APR2027",
-      "dte": 124,
+      "dte": 120,
       "initial_margin_pct": 13.0,
       "tender_margin_pct": 0.0,
       "total_margin_pct": 13.0,
-      "daily_volatility": 0.016823,
-      "annualized_volatility": 0.265995
+      "daily_volatility": 0.01634,
+      "annualized_volatility": 0.258358
     },
     {
       "expiry": "25MAY2027",
-      "dte": 152,
-      "initial_margin_pct": 18.39,
+      "dte": 148,
+      "initial_margin_pct": 17.82,
       "tender_margin_pct": 0.0,
-      "total_margin_pct": 18.39,
-      "daily_volatility": 0.028827,
-      "annualized_volatility": 0.455795
+      "total_margin_pct": 17.82,
+      "daily_volatility": 0.027982,
+      "annualized_volatility": 0.442434
     }
   ],
   "NATGASMINI": [
     {
       "expiry": "28DEC2026",
-      "dte": 4,
-      "initial_margin_pct": 20.92,
-      "tender_margin_pct": 20.0,
-      "total_margin_pct": 40.92,
-      "daily_volatility": 0.032573,
-      "annualized_volatility": 0.515024
+      "dte": 0,
+      "initial_margin_pct": 20.56,
+      "tender_margin_pct": 25.0,
+      "total_margin_pct": 45.56,
+      "daily_volatility": 0.032047,
+      "annualized_volatility": 0.506708
     },
     {
       "expiry": "25JAN2027",
-      "dte": 32,
-      "initial_margin_pct": 16.1,
+      "dte": 28,
+      "initial_margin_pct": 15.75,
       "tender_margin_pct": 0.0,
-      "total_margin_pct": 16.1,
-      "daily_volatility": 0.025397,
-      "annualized_volatility": 0.401562
+      "total_margin_pct": 15.75,
+      "daily_volatility": 0.02486,
+      "annualized_volatility": 0.393071
     },
     {
       "expiry": "23FEB2027",
-      "dte": 61,
+      "dte": 57,
       "initial_margin_pct": 13.0,
       "tender_margin_pct": 0.0,
       "total_margin_pct": 13.0,
-      "daily_volatility": 0.016613,
-      "annualized_volatility": 0.262675
+      "daily_volatility": 0.016248,
+      "annualized_volatility": 0.256903
     },
     {
       "expiry": "25MAR2027",
-      "dte": 91,
+      "dte": 87,
       "initial_margin_pct": 13.0,
       "tender_margin_pct": 0.0,
       "total_margin_pct": 13.0,
-      "daily_volatility": 0.015,
-      "annualized_volatility": 0.237171
+      "daily_volatility": 0.014765,
+      "annualized_volatility": 0.233455
     },
     {
       "expiry": "27APR2027",
-      "dte": 124,
+      "dte": 120,
       "initial_margin_pct": 13.0,
       "tender_margin_pct": 0.0,
       "total_margin_pct": 13.0,
-      "daily_volatility": 0.017916,
-      "annualized_volatility": 0.283277
+      "daily_volatility": 0.017407,
+      "annualized_volatility": 0.275229
     },
     {
       "expiry": "25MAY2027",
-      "dte": 152,
-      "initial_margin_pct": 29.51,
+      "dte": 148,
+      "initial_margin_pct": 28.56,
       "tender_margin_pct": 0.0,
-      "total_margin_pct": 29.51,
-      "daily_volatility": 0.044944,
-      "annualized_volatility": 0.710627
+      "total_margin_pct": 28.56,
+      "daily_volatility": 0.043612,
+      "annualized_volatility": 0.689566
     }
   ]
 }
