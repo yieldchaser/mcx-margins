@@ -68,9 +68,9 @@
   ],
   "historical_contract_legs_backtest": {
     "total_legs_simulated": 243,
-    "vamb_margin_call_legs": 27,
+    "vamb_margin_call_legs": 28,
     "fixed_31_margin_call_legs": 59,
-    "vamb_survival_rate_pct": 88.89,
+    "vamb_survival_rate_pct": 88.48,
     "fixed_31_survival_rate_pct": 75.72
   },
   "formula": "Lots = Floor( Capital / (Initial_Margin% + Safety_Shield%) / Contract_Value )",

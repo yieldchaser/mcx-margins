@@ -2,31 +2,31 @@
   "schema_version": "1.0.0",
   "source": "market_futures",
   "status": "warn",
-  "generated_at": "2026-12-28T21:58:13Z",
-  "latest_date": "2026-12-24",
+  "generated_at": "2026-12-29T02:07:59Z",
+  "latest_date": "2026-12-28",
   "date_range": {
     "from": "2007-01-01",
-    "to": "2026-12-24"
+    "to": "2026-12-28"
   },
   "freshness": {
-    "label": "DELAYED",
-    "age_days": 4
+    "label": "LIVE",
+    "age_days": 1
   },
-  "row_count": 22694,
+  "row_count": 22706,
   "symbols": {
     "NATURALGAS": {
-      "rows": 17575,
-      "dates": 5119,
+      "rows": 17581,
+      "dates": 5120,
       "expiries": 245,
       "first_date": "2007-01-01",
-      "latest_date": "2026-12-24"
+      "latest_date": "2026-12-28"
     },
     "NATGASMINI": {
-      "rows": 5119,
-      "dates": 972,
+      "rows": 5125,
+      "dates": 973,
       "expiries": 50,
       "first_date": "2023-03-14",
-      "latest_date": "2026-12-24"
+      "latest_date": "2026-12-28"
     }
   },
   "validation": {
@@ -53,20 +53,20 @@
       {
         "name": "stale_source",
         "status": "ok",
-        "message": "Market data freshness: DELAYED.",
-        "count": 4
+        "message": "Market data freshness: LIVE.",
+        "count": 1
       },
       {
         "name": "weekday_gaps_naturalgas",
         "status": "warn",
         "message": "Large number of weekday gaps detected; includes exchange holidays.",
-        "count": 95
+        "count": 96
       },
       {
         "name": "weekday_gaps_natgasmini",
         "status": "ok",
         "message": "Weekday gaps are within expected holiday/backfill tolerance.",
-        "count": 16
+        "count": 17
       }
     ]
   }

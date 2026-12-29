@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-28T21:59:36Z",
+  "generated_at": "2026-12-29T02:09:10Z",
   "series_scope": "front_month",
   "symbols": {
     "NATURALGAS": [
@@ -203508,9 +203508,9 @@
         "symbol": "NATURALGAS",
         "series_scope": "front_month",
         "margin_expiry": "28DEC2026",
-        "market_expiry": null,
-        "matched_expiry": null,
-        "alignment_status": "missing_market",
+        "market_expiry": "28DEC2026",
+        "matched_expiry": "28DEC2026",
+        "alignment_status": "aligned",
         "dte": 0,
         "initial_margin_pct": 20.62,
         "max_intraday_margin_pct": 20.62,
@@ -203526,28 +203526,29 @@
         "annualized_volatility": 0.508178,
         "margin_change_1d": -0.35,
         "margin_change_5d": -2.53,
-        "close": null,
-        "return_pct": null,
-        "return_1d_pct": null,
-        "return_5d_pct": null,
-        "return_20d_pct": null,
-        "rolling_realized_vol_5d": null,
-        "rolling_realized_vol_20d": null,
-        "range_pct": null,
-        "volume_lots": null,
-        "volume_z_20d": null,
-        "volume_pct_252d": null,
-        "open_interest": null,
-        "oi_change_pct": null,
-        "oi_pct_252d": null,
-        "turnover_ratio": null,
-        "liquidity_score": null,
-        "oi_flow_state": null,
-        "margin_price_divergence": null,
-        "margin_vs_realized_vol_gap": null,
-        "margin_per_liquidity": null,
-        "funding_friction_score": null,
-        "oi_aggregate_build_5d": null
+        "close": 276.9,
+        "return_pct": -13.3876,
+        "return_1d_pct": -13.3876,
+        "return_5d_pct": -16.243,
+        "return_20d_pct": -15.425,
+        "rolling_realized_vol_5d": 93.557,
+        "rolling_realized_vol_20d": 73.966,
+        "range_pct": 15.421,
+        "volume_lots": 18763,
+        "volume_z_20d": -2.458,
+        "volume_pct_252d": 4.4,
+        "open_interest": 2087,
+        "oi_change_pct": -71.138,
+        "oi_pct_252d": 1.6,
+        "turnover_ratio": 8.9904,
+        "liquidity_score": 3.3,
+        "oi_flow_state": "long_unwind",
+        "margin_price_divergence": 13.713,
+        "margin_vs_realized_vol_gap": -53.346,
+        "margin_per_liquidity": 6.2485,
+        "funding_friction_score": 86.2,
+        "oi_aggregate_build_5d": true,
+        "parkinson_vol_20d": 57.655
       }
     ],
     "NATGASMINI": [
@@ -249240,9 +249241,9 @@
         "symbol": "NATGASMINI",
         "series_scope": "front_month",
         "margin_expiry": "28DEC2026",
-        "market_expiry": null,
-        "matched_expiry": null,
-        "alignment_status": "missing_market",
+        "market_expiry": "28DEC2026",
+        "matched_expiry": "28DEC2026",
+        "alignment_status": "aligned",
         "dte": 0,
         "initial_margin_pct": 20.56,
         "max_intraday_margin_pct": 20.56,
@@ -249258,75 +249259,76 @@
         "annualized_volatility": 0.506708,
         "margin_change_1d": -0.36,
         "margin_change_5d": -2.52,
-        "close": null,
-        "return_pct": null,
-        "return_1d_pct": null,
-        "return_5d_pct": null,
-        "return_20d_pct": null,
-        "rolling_realized_vol_5d": null,
-        "rolling_realized_vol_20d": null,
-        "range_pct": null,
-        "volume_lots": null,
-        "volume_z_20d": null,
-        "volume_pct_252d": null,
-        "open_interest": null,
-        "oi_change_pct": null,
-        "oi_pct_252d": null,
-        "turnover_ratio": null,
-        "liquidity_score": null,
-        "oi_flow_state": null,
-        "margin_price_divergence": null,
-        "margin_vs_realized_vol_gap": null,
-        "margin_per_liquidity": null,
-        "funding_friction_score": null,
-        "oi_aggregate_build_5d": null
+        "close": 276.7,
+        "return_pct": -13.4772,
+        "return_1d_pct": -13.4772,
+        "return_5d_pct": -16.354,
+        "return_20d_pct": -15.486,
+        "rolling_realized_vol_5d": 94.125,
+        "rolling_realized_vol_20d": 74.005,
+        "range_pct": 15.504,
+        "volume_lots": 30255,
+        "volume_z_20d": -2.384,
+        "volume_pct_252d": 5.2,
+        "open_interest": 8540,
+        "oi_change_pct": -49.596,
+        "oi_pct_252d": 4.8,
+        "turnover_ratio": 3.5427,
+        "liquidity_score": 5.0,
+        "oi_flow_state": "long_unwind",
+        "margin_price_divergence": 13.834,
+        "margin_vs_realized_vol_gap": -53.445,
+        "margin_per_liquidity": 4.112,
+        "funding_friction_score": 77.3,
+        "oi_aggregate_build_5d": true,
+        "parkinson_vol_20d": 58.951
       }
     ]
   },
   "summaries": {
     "NATURALGAS": {
-      "aligned_obs": 4319,
+      "aligned_obs": 4320,
       "lag_correlations": {
         "lag_0": {
-          "price_return": 0.0488,
+          "price_return": 0.0489,
           "realized_vol_20d": 0.0127,
-          "volume_z_20d": 0.1131,
+          "volume_z_20d": 0.1132,
           "oi_change_pct": -0.1886
         },
         "lag_1": {
-          "price_return": 0.0295,
+          "price_return": 0.0296,
           "realized_vol_20d": -0.0659,
           "volume_z_20d": 0.1299,
           "oi_change_pct": 0.0271
         },
         "lag_5": {
           "price_return": 0.0045,
-          "realized_vol_20d": -0.0658,
+          "realized_vol_20d": -0.0659,
           "volume_z_20d": -0.005,
           "oi_change_pct": 0.0033
         }
       }
     },
     "NATGASMINI": {
-      "aligned_obs": 972,
+      "aligned_obs": 973,
       "lag_correlations": {
         "lag_0": {
-          "price_return": 0.1302,
-          "realized_vol_20d": 0.0155,
-          "volume_z_20d": 0.0244,
-          "oi_change_pct": -0.2551
+          "price_return": 0.1298,
+          "realized_vol_20d": 0.0154,
+          "volume_z_20d": 0.0247,
+          "oi_change_pct": -0.255
         },
         "lag_1": {
           "price_return": -0.0297,
           "realized_vol_20d": -0.0731,
-          "volume_z_20d": 0.1801,
-          "oi_change_pct": 0.0401
+          "volume_z_20d": 0.18,
+          "oi_change_pct": 0.0402
         },
         "lag_5": {
-          "price_return": 0.0307,
-          "realized_vol_20d": -0.0686,
+          "price_return": 0.0308,
+          "realized_vol_20d": -0.0687,
           "volume_z_20d": 0.0526,
-          "oi_change_pct": 0.0094
+          "oi_change_pct": 0.0095
         }
       }
     }
