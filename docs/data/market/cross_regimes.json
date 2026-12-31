@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-30T19:02:06Z",
+  "generated_at": "2026-12-31T00:02:54Z",
   "series_scope": "front_month",
   "symbols": {
     "NATURALGAS": {
@@ -56177,6 +56177,19 @@
           "rolling_realized_vol_20d": 73.225,
           "initial_margin_pct": 23.99,
           "liquidity_score": 53.4
+        },
+        {
+          "date": "2026-12-30",
+          "series_scope": "front_month",
+          "matched_expiry": "25JAN2027",
+          "vol_regime": "STRESS",
+          "margin_regime": "ELEVATED",
+          "liquidity_regime": "NORMAL",
+          "funding_friction_score": 72.5,
+          "return_1d_pct": -1.3328,
+          "rolling_realized_vol_20d": 71.453,
+          "initial_margin_pct": 23.28,
+          "liquidity_score": 57.2
         }
       ],
       "event_windows": [
@@ -58435,21 +58448,21 @@
       ],
       "correlations": {
         "lag_0": {
-          "price_return": 0.049,
-          "realized_vol_20d": 0.0133,
+          "price_return": 0.0491,
+          "realized_vol_20d": 0.0132,
           "volume_z_20d": 0.1128,
-          "oi_change_pct": -0.1859
+          "oi_change_pct": -0.1858
         },
         "lag_1": {
           "price_return": 0.0274,
-          "realized_vol_20d": -0.0652,
+          "realized_vol_20d": -0.0653,
           "volume_z_20d": 0.1288,
-          "oi_change_pct": 0.027
+          "oi_change_pct": 0.0265
         },
         "lag_5": {
-          "price_return": 0.0042,
+          "price_return": 0.0041,
           "realized_vol_20d": -0.0655,
-          "volume_z_20d": -0.0053,
+          "volume_z_20d": -0.0052,
           "oi_change_pct": 0.0032
         }
       }
@@ -71117,6 +71130,19 @@
           "rolling_realized_vol_20d": 73.275,
           "initial_margin_pct": 24.01,
           "liquidity_score": 55.6
+        },
+        {
+          "date": "2026-12-30",
+          "series_scope": "front_month",
+          "matched_expiry": "25JAN2027",
+          "vol_regime": "STRESS",
+          "margin_regime": "ELEVATED",
+          "liquidity_regime": "NORMAL",
+          "funding_friction_score": 68.3,
+          "return_1d_pct": -1.3714,
+          "rolling_realized_vol_20d": 71.53,
+          "initial_margin_pct": 23.29,
+          "liquidity_score": 57.6
         }
       ],
       "event_windows": [
@@ -73375,22 +73401,22 @@
       ],
       "correlations": {
         "lag_0": {
-          "price_return": 0.1301,
-          "realized_vol_20d": 0.0165,
-          "volume_z_20d": 0.0235,
+          "price_return": 0.1302,
+          "realized_vol_20d": 0.0163,
+          "volume_z_20d": 0.0237,
           "oi_change_pct": -0.2444
         },
         "lag_1": {
           "price_return": -0.0346,
-          "realized_vol_20d": -0.0718,
-          "volume_z_20d": 0.1766,
-          "oi_change_pct": 0.0394
+          "realized_vol_20d": -0.072,
+          "volume_z_20d": 0.1767,
+          "oi_change_pct": 0.0375
         },
         "lag_5": {
-          "price_return": 0.0301,
+          "price_return": 0.0299,
           "realized_vol_20d": -0.0683,
-          "volume_z_20d": 0.0513,
-          "oi_change_pct": 0.0091
+          "volume_z_20d": 0.0516,
+          "oi_change_pct": 0.0092
         }
       }
     }
