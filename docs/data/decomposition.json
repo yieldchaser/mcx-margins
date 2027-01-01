@@ -2,10 +2,10 @@
   "slope": 7.5893,
   "intercept": -4.8442,
   "today": {
-    "actual": 22.63,
-    "fair_margin": 21.784,
-    "policy_buffer": 0.846,
-    "buffer_percentile": 25
+    "actual": 22.2,
+    "fair_margin": 21.303,
+    "policy_buffer": 0.897,
+    "buffer_percentile": 26
   },
   "timeseries": [
     {
@@ -26011,6 +26011,12 @@
       "actual": 22.63,
       "fair_margin": 21.784,
       "policy_buffer": 0.846
+    },
+    {
+      "date": "2027-01-01",
+      "actual": 22.2,
+      "fair_margin": 21.303,
+      "policy_buffer": 0.897
     }
   ]
 }
