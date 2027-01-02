@@ -8,8 +8,8 @@
       "p_flat": 0.428,
       "days_since_change": 0,
       "vol_cushion_pct": 46.6,
-      "hike_trigger_up_price": 268.52,
-      "hike_trigger_dn_price": 239.13,
+      "hike_trigger_up_price": 268.95,
+      "hike_trigger_dn_price": 239.51,
       "hike_trigger_pct": 5.8,
       "hike_locked": false
     },
@@ -34,8 +34,8 @@
       "p_flat": 0.98,
       "days_since_change": 29,
       "vol_cushion_pct": -22.2,
-      "hike_trigger_up_price": 220.2,
-      "hike_trigger_dn_price": 192.53,
+      "hike_trigger_up_price": 219.23,
+      "hike_trigger_dn_price": 191.69,
       "hike_trigger_pct": 6.71,
       "hike_locked": false
     },
@@ -47,8 +47,8 @@
       "p_flat": 0.98,
       "days_since_change": 32,
       "vol_cushion_pct": -27.3,
-      "hike_trigger_up_price": 229.94,
-      "hike_trigger_dn_price": 199.16,
+      "hike_trigger_up_price": 228.87,
+      "hike_trigger_dn_price": 198.23,
       "hike_trigger_pct": 7.19,
       "hike_locked": false
     },
@@ -73,8 +73,8 @@
       "p_flat": 0.062,
       "days_since_change": 0,
       "vol_cushion_pct": 12.9,
-      "hike_trigger_up_price": 269.62,
-      "hike_trigger_dn_price": 240.61,
+      "hike_trigger_up_price": 269.4,
+      "hike_trigger_dn_price": 240.42,
       "hike_trigger_pct": 5.69,
       "hike_locked": false
     }
@@ -85,14 +85,14 @@
   "coefficients": {
     "hike": {
       "coef": [
-        -0.026331836546391076,
-        -0.0006179285549419534,
-        0.02334085799640486,
-        0.013702075059864243,
-        -3.4012517055169784,
-        -0.02338535099740272
+        -0.02633169705285049,
+        -0.000618925737569721,
+        0.023340844011625776,
+        0.013702070153173448,
+        -3.4012517982644965,
+        -0.023385482500453036
       ],
-      "intercept": -2.0099660116095275,
+      "intercept": -2.0099649596107496,
       "features": [
         "margin_pct",
         "vol_pct",
@@ -104,14 +104,14 @@
     },
     "cut": {
       "coef": [
-        0.02677608029754325,
-        0.0038974004233643077,
-        -0.045946135460062106,
-        0.05295959917175577,
-        -3.332853229037151,
-        -0.005613111971222617
+        0.02634729334014168,
+        0.00716844057322488,
+        -0.04595946369473821,
+        0.052957499417689326,
+        -3.331264989115681,
+        -0.0051836421261502
       ],
-      "intercept": -4.638262013712246,
+      "intercept": -4.640055125177167,
       "features": [
         "margin_pct",
         "vol_pct",
